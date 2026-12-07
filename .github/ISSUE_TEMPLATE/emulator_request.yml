@@ -1,0 +1,32 @@
+name: Emulator Request
+description: Request built-in launch support for an Android emulator or fork
+title: "[Emulator]: "
+labels: ["emulator-request"]
+body:
+  - type: input
+    id: system
+    attributes:
+      label: Target Console / System
+      placeholder: PlayStation 2 / Nintendo Switch / 3DS
+    validations:
+      required: true
+  - type: input
+    id: emulator_name
+    attributes:
+      label: Emulator Name
+      placeholder: Example Emulator
+    validations:
+      required: true
+  - type: input
+    id: package_name
+    attributes:
+      label: Android Package Name
+      description: Found in app info or Manage > Emulators > Add APK
+      placeholder: com.example.emulator
+    validations:
+      required: true
+  - type: textarea
+    id: launch_details
+    attributes:
+      label: Launch Activity / Intent Extras (Optional)
+      description: Specific activity class name or intent extra keys if known

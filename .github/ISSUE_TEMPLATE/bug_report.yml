@@ -1,0 +1,39 @@
+name: Bug Report
+description: Report a UI issue, scraper bug, or emulator launch problem in IntoTheBox
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: IntoTheBox Version
+      description: Release version installed (e.g., v1.0.0)
+      placeholder: v1.0.0
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device & Android Version
+      description: Phone, tablet, or handheld model + Android version
+      placeholder: POCO X7 Pro (Android 15)
+    validations:
+      required: true
+  - type: input
+    id: input_mode
+    attributes:
+      label: Input Mode
+      description: Controller, Touchscreen, or Both
+      placeholder: Controller + Touch
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Clear description of the bug and steps to reproduce it
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: Screenshots or Logs (Optional)
+      description: Attach screenshots or ADB logcat details if applicable

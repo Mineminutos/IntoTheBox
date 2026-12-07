@@ -1,0 +1,6 @@
+*.apk
+*.jks
+*.keystore
+.DS_Store
+Thumbs.db
+RELEASE_NOTES.md
