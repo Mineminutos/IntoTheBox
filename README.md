@@ -8,7 +8,7 @@
       <img src="https://img.shields.io/badge/Download-Latest%20APK-26EC46?style=for-the-badge&logo=android&logoColor=white" alt="Download Latest APK" />
     </a>
   </p>
-  <p><sub>Android 8.0+ · Landscape Console UI · Free with no ads</sub></p>
+  <p><sub>Android 8.0+ · Landscape Console UI · Bilingual UI (EN / PT-BR) · Free with no ads</sub></p>
 </div>
 
 ---
@@ -18,21 +18,21 @@
 <table>
   <tr>
     <td align="center" width="50%">
-      <img src="assets/preview-home.png" alt="IntoTheBox Home Screen" /><br />
+      <img src="assets/preview-home-en.png" alt="IntoTheBox Home Screen" /><br />
       <sub><strong>Home Dashboard</strong> — Dynamic 16:9 hero backdrop, luminous neon focus glow, live FPS/RAM/Temp & clock widgets</sub>
     </td>
     <td align="center" width="50%">
-      <img src="assets/preview-library.png" alt="IntoTheBox Full Library" /><br />
+      <img src="assets/preview-library-en.png" alt="IntoTheBox Full Library" /><br />
       <sub><strong>Full Library</strong> — Pure 1:1 covers, system sidebar filter, storage chart, and 4/5/6-column layout</sub>
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
-      <img src="assets/preview-guide.png" alt="IntoTheBox Floating Quick Guide" /><br />
+      <img src="assets/preview-guide-en.png" alt="IntoTheBox Floating Quick Guide" /><br />
       <sub><strong>Quick Guide</strong> — Fast access to recent games, installed emulators, live telemetry, and accent colors</sub>
     </td>
     <td align="center" width="50%">
-      <img src="assets/preview-artwork-crop.png" alt="IntoTheBox Interactive Artwork Cropper" /><br />
+      <img src="assets/preview-artwork-crop-en.png" alt="IntoTheBox Interactive Artwork Cropper" /><br />
       <sub><strong>Manual Artwork & Cropper</strong> — Web artwork picker with size filters and uncropped pan & zoom framing</sub>
     </td>
   </tr>
@@ -41,6 +41,10 @@
 ---
 
 ## Features
+
+- **Animated Boot Splash & Bilingual Interface (EN / PT-BR)**
+  - Features a console-style animated **IntoTheBox** boot splash, startup chime, and matching Android 12+ icon launch screen.
+  - Automatically follows your device language (defaulting to **English** on non-Portuguese systems), with a manual selector (`Auto (System)`, `English`, `Português (BR)`) under **Manage > Profile, Theme & Launcher**.
 
 - **Dual Gamepad & Touch Navigation**
   - **Controller**: Navigate cleanly with D-Pad or left analog stick, launch immediately with **A**, press **Menu / Start** on any game for options, **View / Select** to switch emulators, **X** to favorite, **Y** to search, **LB / RB** to cycle tabs, and **Guide** to open the quick overlay.
@@ -53,7 +57,7 @@
   - Built-in launch profiles for dozens of standalone emulators and RetroArch cores, plus **per-game emulator overrides** and **custom APK emulator profiles**. See [Supported Systems & Emulators](SUPPORTED_SYSTEMS.md).
 - **Smart 1:1 Artwork Scraping & Interactive Cropper**
   - Automatically prioritizes genuine `1:1` (`1024×1024` / `512×512`) square covers first across **SteamGridDB**, **ScreenScraper.fr**, **Libretro Thumbnails**, **Steam CDN**, and **Wikipedia**, falling back to non-square posters only when no square artwork exists.
-  - Includes a built-in manual artwork picker with source transparency, size filters (`Tamanho: Todos`, `1:1 / 16:9`, `600×600+` / `16:9 HD`), local image import from device storage, and an uncropped interactive pan & zoom preview saving crisp `600×600` (`1:1`) covers and `1920×1080` (`16:9`) hero backgrounds.
+  - Includes a built-in manual artwork picker with source transparency, size filters (`Size: All`, `Force: 1:1 Square` / `Force: 16:9 Wide`, `Force: 600×600+` / `Force: 16:9 HD`), local image import from device storage, and an uncropped interactive pan & zoom preview saving crisp `600×600` (`1:1`) covers and `1920×1080` (`16:9`) hero backgrounds.
 - **RetroAchievements Integration**
   - Connect your RetroAchievements account with your Web API key under **Manage > Accounts & Sources** to sync unlocked trophies and display your avatar in the top HUD and Quick Guide.
 - **Live Telemetry Widgets & Floating Quick Guide**
@@ -66,11 +70,11 @@
 ## Quick Setup
 
 1. Download and install the latest `.apk` from [Releases](https://github.com/Mineminutos/IntoTheBox/releases/latest).
-2. Open **Manage > Pastas e ROMs**:
-   - Grant **All Files Access** (or pick a folder via Android **SAF / SD** picker).
-   - Tap **Criar pastas de consoles** to create standard folders inside `/storage/emulated/0/ROMs` (such as `switch/`, `ps2/`, `gc/`, `psp/`, `gba/`), or point IntoTheBox to your existing ROM folders.
-3. Place your legally backed-up ROMs into their matching console folders and tap **Escanear biblioteca agora**.
-4. *(Optional)* Open **Manage > Contas & Fontes** to connect your **SteamGridDB** API key, **ScreenScraper.fr** credentials, and **RetroAchievements** Web API key.
+2. Open **Manage > Folders & ROMs**:
+   - Grant **All Files Access** (or pick a folder using the Android **SAF / SD Folder** picker).
+   - Tap **Create console folders** to generate standard folders inside `/storage/emulated/0/ROMs` (such as `switch/`, `ps2/`, `gc/`, `psp/`, `gba/`), or point IntoTheBox to your existing ROM folders.
+3. Place your legally backed-up ROMs into their matching console folders and tap **Scan library now**.
+4. *(Optional)* Open **Manage > Accounts & Sources** to connect your **SteamGridDB** API key, **ScreenScraper.fr** credentials, and **RetroAchievements** Web API key.
 
 ---
 
@@ -91,3 +95,10 @@
 IntoTheBox is an independent frontend and launcher. **No ROMs, BIOS files, copyrighted game assets, or emulator binaries are included.** Users must provide their own legally obtained games and install their preferred emulators separately.
 
 See also: [Supported Systems](SUPPORTED_SYSTEMS.md) · [Privacy Policy](PRIVACY_POLICY.md)
+
+---
+
+## Source Code Status & AI Disclosure
+
+- **Closed-Source (Release-Only)**: This repository currently hosts official `.apk` releases and documentation only. The source code remains closed for now while features are refined and broadly tested, and **will open publicly once the project reaches a mature, thoroughly tested milestone (expected around v2.0)**. Please avoid opening issues asking for the source code until then.
+- **AI & Google Antigravity Disclosure**: This project uses AI and was built with the assistance of **Google Antigravity**.

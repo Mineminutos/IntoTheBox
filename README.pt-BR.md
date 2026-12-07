@@ -8,7 +8,7 @@
       <img src="https://img.shields.io/badge/Download-%C3%9Altimo%20APK-26EC46?style=for-the-badge&logo=android&logoColor=white" alt="Baixar último APK" />
     </a>
   </p>
-  <p><sub>Android 8.0+ · Interface horizontal para celular, tablet e portátil · Gratuito e sem anúncios</sub></p>
+  <p><sub>Android 8.0+ · Interface horizontal para celular, tablet e portátil · Bilíngue (EN / PT-BR) · Gratuito e sem anúncios</sub></p>
 </div>
 
 ---
@@ -41,6 +41,10 @@
 ---
 
 ## Recursos
+
+- **Tela de Abertura e Idiomas (Inglês / Português BR)**
+  - Tela de abertura animada com som inicial opcional e ícone de abertura no padrão Android 12+.
+  - Detecta o idioma do sistema automaticamente (com **Inglês** como padrão fora de aparelhos em português) e permite alternar entre `Automático (Sistema)`, `English` e `Português (BR)` em **Gerenciar > Perfil, Tema & Launcher**.
 
 - **Controle e Toque Sem Conflito**
   - **Controle**: navegue com D-Pad ou analógico esquerdo, abra direto com **A**, use **Menu / Start** para opções do jogo, **View / Select** para trocar o emulador, **X** para favoritar, **Y** para buscar, **LB / RB** para mudar de aba e **Guia** para abrir o painel lateral.
@@ -89,3 +93,10 @@
 O IntoTheBox é apenas um launcher/frontend independente. **Não inclui ROMs, arquivos de BIOS nem emuladores embutidos.**
 
 Veja também: [Sistemas Suportados](SUPPORTED_SYSTEMS.md) · [Política de Privacidade](PRIVACY_POLICY.md)
+
+---
+
+## Código-Fonte e Nota de Esclarecimento
+
+- **Status do código-fonte**: este repositório publica apenas os lançamentos oficiais (`.apk`) e a documentação do projeto (**código fechado / release-only**). A abertura pública do código está prevista para quando o app estiver funcional e amplamente testado em uso real — provavelmente a partir da versão **2.0**. Evite abrir *issues* solicitando o código-fonte até lá.
+- **Uso de IA no desenvolvimento**: este projeto utiliza inteligência artificial e foi desenvolvido com o auxílio do **Google Antigravity**.
