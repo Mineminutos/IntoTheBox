@@ -1,33 +1,21 @@
-# Privacy Policy · Política de Privacidade
+# Privacy policy · Política de privacidade
 
 **Last updated:** December 6, 2026
 
 ## English
 
-IntoTheBox is a local-first Android gaming launcher and frontend with **no advertisements, no analytics SDKs, and no tracking**.
+IntoTheBox runs locally on your device and includes no ads, analytics SDKs, or tracking.
 
-1. **Data Stored Locally on Your Device**
-   - Your scanned game metadata, custom titles, favorites, hidden game IDs, cropped `1:1` covers / `16:9` hero wallpapers, emulator preferences, and any optional personal credentials you enter (**SteamGridDB API key**, **ScreenScraper.fr username/password**, **RetroAchievements username/Web API key**) are stored strictly on your device inside private app storage (`SharedPreferences`, local Room database, and app-internal `files/`).
-   - None of your personal files or credentials are sent to IntoTheBox servers (there are none).
-
-2. **Network Requests**
-   - Network access is used only when artwork scraping, manual artwork search, or RetroAchievements sync runs:
-     - Direct HTTPS requests to **SteamGridDB**, **ScreenScraper.fr**, **Libretro Thumbnails**, **Steam Store API/CDN**, **Wikipedia REST API**, or **RetroAchievements Web API** based on the sources and keys you enable.
-
-3. **Android Permissions Used**
-   - **Storage (`MANAGE_EXTERNAL_STORAGE` / SAF / `READ_MEDIA_IMAGES`)**: Used strictly to scan your selected ROM folders, read/write console folder structures, and import user-picked covers, wallpapers, or avatars.
-   - **Installed Packages (`QUERY_ALL_PACKAGES`)**: Used strictly to detect installed emulators, launch your selected game with its matching emulator, and list installed Android games/ports when enabled.
+1. Local storage: scanned game metadata, custom titles, favorites, hidden game IDs, cropped `1:1` covers / `16:9` hero backgrounds, emulator choices, and optional credentials you enter (SteamGridDB API key, ScreenScraper.fr login, RetroAchievements username and Web API key) stay inside private app storage (`SharedPreferences`, local Room database, and app-internal `files/`). Nothing is sent to IntoTheBox servers because there are none.
+2. Network requests: network calls run only during artwork scraping, manual artwork search, or RetroAchievements trophy sync, making direct HTTPS requests to the providers you leave enabled (SteamGridDB, ScreenScraper.fr, Libretro Thumbnails, Steam Store API/CDN, Wikipedia REST API, or RetroAchievements Web API).
+3. Android permissions: storage access (`MANAGE_EXTERNAL_STORAGE` / SAF / `READ_MEDIA_IMAGES`) is used only to scan ROM folders, create console directories, and import images you pick manually. Package visibility (`QUERY_ALL_PACKAGES`) is used to detect installed emulators, launch each ROM in its matching app, and list installed Android games/ports when enabled.
 
 ---
 
 ## Português (BR)
 
-O **IntoTheBox** funciona localmente no aparelho, **sem anúncios, sem telemetria e sem rastreamento**.
+O IntoTheBox roda localmente no aparelho e não inclui anúncios nem SDKs de análise ou rastreamento.
 
-1. **Dados salvos apenas no seu aparelho**
-   - Metadados dos jogos, favoritos, jogos ocultos, capas `1:1` e fundos `16:9`, preferências de emuladores e eventuais chaves/logins inseridos por você (**SteamGridDB**, **ScreenScraper.fr** e **RetroAchievements**) ficam salvos somente no armazenamento privado local do aplicativo.
-2. **Conexões de rede**
-   - A internet é usada apenas nas consultas de capas e troféus diretamente com os provedores que você deixar ativados (**SteamGridDB**, **ScreenScraper.fr**, **Libretro**, **Steam CDN**, **Wikipedia** e **RetroAchievements**).
-3. **Permissões do Android**
-   - **Armazenamento / SAF / Imagens**: usado apenas para ler suas pastas de ROMs e importar imagens locais escolhidas por você.
-   - **Lista de aplicativos instalados**: usado apenas para identificar emuladores instalados, abrir o emulador correto para cada ROM e listar seus jogos Android.
+1. Dados salvos no aparelho: metadados da biblioteca, títulos editados, favoritos, jogos ocultos, capas `1:1`, fundos `16:9`, escolhas de emulador e eventuais credenciais inseridas por você (SteamGridDB, ScreenScraper.fr e RetroAchievements) ficam guardados somente no armazenamento privado do aplicativo (`SharedPreferences`, banco local Room e pasta interna `files/`), sem envio a servidores próprios.
+2. Conexões de rede: o acesso à internet só acontece durante busca automática ou manual de artes e sincronização de troféus, em requisições HTTPS diretas para os serviços que você deixar ativados (SteamGridDB, ScreenScraper.fr, Libretro Thumbnails, Steam Store API/CDN, Wikipedia e RetroAchievements).
+3. Permissões do Android: o acesso a arquivos (`MANAGE_EXTERNAL_STORAGE`, SAF e leitura de imagens) serve apenas para ler suas pastas de ROMs, criar pastas de consoles e importar imagens escolhidas por você; a consulta de aplicativos instalados (`QUERY_ALL_PACKAGES`) identifica emuladores disponíveis, abre cada jogo no app correspondente e lista jogos nativos quando a opção está ligada.

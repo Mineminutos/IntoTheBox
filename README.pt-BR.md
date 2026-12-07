@@ -1,14 +1,14 @@
 <div align="center">
   <img src="assets/intothebox-logo.png" width="96" alt="Logo do IntoTheBox" />
   <h1>IntoTheBox</h1>
-  <p>Frontend Android com visual de console para emuladores e jogos nativos, feito para controle e toque.</p>
+  <p>Frontend Android para emuladores e jogos nativos, feito para controle e tela de toque.</p>
   <p><a href="README.md">English</a> · <strong>Português (BR)</strong></p>
   <p>
     <a href="https://github.com/Mineminutos/IntoTheBox/releases/latest">
       <img src="https://img.shields.io/badge/Download-%C3%9Altimo%20APK-26EC46?style=for-the-badge&logo=android&logoColor=white" alt="Baixar último APK" />
     </a>
   </p>
-  <p><sub>Android 8.0+ · Interface horizontal para celular, tablet e portátil · Bilíngue (EN / PT-BR) · Gratuito e sem anúncios</sub></p>
+  <p><sub>Android 8.0+ · Paisagem · Inglês e Português (BR) · Gratuito, sem anúncios</sub></p>
 </div>
 
 ---
@@ -19,21 +19,21 @@
   <tr>
     <td align="center" width="50%">
       <img src="assets/preview-home.png" alt="Tela inicial do IntoTheBox" /><br />
-      <sub><strong>Tela Inicial</strong> — Fundo dinâmico 16:9, brilho neon no foco e widgets ao vivo de FPS, RAM, temperatura e relógio</sub>
+      <sub><strong>Tela inicial</strong> — Papel de parede 16:9 por jogo, foco iluminado e medidores de FPS, RAM, temperatura e relógio</sub>
     </td>
     <td align="center" width="50%">
       <img src="assets/preview-library.png" alt="Biblioteca completa do IntoTheBox" /><br />
-      <sub><strong>Biblioteca Completa</strong> — Capas 1:1 limpas, filtro lateral por console, anel de armazenamento e grade de 4, 5 ou 6 colunas</sub>
+      <sub><strong>Biblioteca</strong> — Capas quadradas (1:1), filtro lateral por plataforma, uso de armazenamento e grade de 4, 5 ou 6 colunas</sub>
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
       <img src="assets/preview-guide.png" alt="Guia flutuante do IntoTheBox" /><br />
-      <sub><strong>Guia Rápido</strong> — Jogos recentes, emuladores detectados, monitoramento ao vivo e troca rápida da cor de destaque</sub>
+      <sub><strong>Guia rápido</strong> — Últimos jogos abertos, emuladores instalados, leitura de hardware e cor de destaque</sub>
     </td>
     <td align="center" width="50%">
       <img src="assets/preview-artwork-crop.png" alt="Recorte interativo de capa do IntoTheBox" /><br />
-      <sub><strong>Busca e Recorte de Arte</strong> — Filtro por proporção/resolução e ajuste completo com arrasto e zoom sem pré-corte</sub>
+      <sub><strong>Troca e recorte de arte</strong> — Busca online com filtro de tamanho e ajuste livre de zoom e enquadramento</sub>
     </td>
   </tr>
 </table>
@@ -42,61 +42,42 @@
 
 ## Recursos
 
-- **Tela de Abertura e Idiomas (Inglês / Português BR)**
-  - Tela de abertura animada com som inicial opcional e ícone de abertura no padrão Android 12+.
-  - Detecta o idioma do sistema automaticamente (com **Inglês** como padrão fora de aparelhos em português) e permite alternar entre `Automático (Sistema)`, `English` e `Português (BR)` em **Gerenciar > Perfil, Tema & Launcher**.
+O IntoTheBox reúne jogos de emulador e jogos nativos do Android numa interface horizontal pensada para portáteis, celulares com controle acoplado e tablets. No controle, você navega pelo D-Pad ou analógico esquerdo, abre o jogo com `A`, chama as opções em `Menu / Start`, troca o emulador daquele jogo no `View / Select`, favorita no `X`, pesquisa no `Y`, alterna abas com `LB / RB` e abre o painel lateral pelo botão `Guia`. Na tela de toque, o primeiro toque só seleciona o card e atualiza o fundo `16:9`; o segundo toque abre o jogo e segurar abre o menu de opções — assim ninguém inicia nada por esbarrão ao rolar a biblioteca.
 
-- **Controle e Toque Sem Conflito**
-  - **Controle**: navegue com D-Pad ou analógico esquerdo, abra direto com **A**, use **Menu / Start** para opções do jogo, **View / Select** para trocar o emulador, **X** para favoritar, **Y** para buscar, **LB / RB** para mudar de aba e **Guia** para abrir o painel lateral.
-  - **Toque**: o 1º toque seleciona o card e atualiza o fundo `16:9`; o 2º toque no card selecionado abre o jogo; segurar o toque abre as opções.
-- **Brilho Neon e Modo Launcher**
-  - HUD flutuante limpo no topo, halo neon ao redor do item em foco com cores personalizáveis, sons de navegação opcionais, fundos `16:9` com transição suave e opção de definir o **IntoTheBox** como tela inicial padrão do Android.
-- **24 Plataformas de Console + Jogos e Ports Android**
-  - Organiza ROMs por pastas desde portáteis 8-bit (Game Boy, GBC, GBA, NES, SNES, Mega Drive, Arcade, PS1, N64, Dreamcast, Saturn, NDS) até PS2, GameCube, Wii, Wii U, 3DS, PS Vita e Nintendo Switch.
-  - Detecta jogos Android (`CATEGORY_GAME`) automaticamente e traz seletor manual para adicionar ports ou outros aplicativos.
-  - Compatível com os principais emuladores Android e núcleos do RetroArch, troca de emulador por jogo e cadastro de APKs customizados. Veja a lista em [Sistemas Suportados](SUPPORTED_SYSTEMS.md).
-- **Busca Automática em 1:1 e Recorte Manual**
-  - Ao escanear jogos, prioriza capas quadradas `1:1` (`1024×1024` e `512×512`) no **SteamGridDB**, **ScreenScraper.fr**, **Libretro Thumbnails**, **Steam CDN** e **Wikipedia**, só usando pôsteres verticais quando não existir opção quadrada.
-  - Na troca manual, permite filtrar por `Todos`, `1:1 / 16:9` ou `600×600+` (`16:9 HD`), importar imagem do aparelho e enquadrar a imagem inteira com arrasto e zoom antes de salvar em `600×600` (`1:1`) ou `1920×1080` (`16:9`).
-- **Integração com RetroAchievements**
-  - Conecte seu usuário e Web API Key em **Gerenciar > Contas & Fontes** para exibir sua foto de perfil e contagem de troféus desbloqueados no topo e no Guia.
-- **Widgets de Desempenho e Organização**
-  - Medição ao vivo de FPS com gráfico de linha, taxa de atualização (`Hz`), uso de RAM, temperatura da bateria, espaço livre, controle conectado e seção **Jogos ocultos** para restaurar jogos ocultados na biblioteca.
+A varredura lê pastas dedicadas de 24 plataformas, dos sistemas 8-bit e 16-bit (Game Boy, GBC, GBA, NES, SNES, Mega Drive, Master System, Game Gear, PC Engine, Atari 2600 e Arcade) até PS1, N64, Saturn, Dreamcast, NDS, PSP, PS2, GameCube, Wii, Wii U, 3DS, PS Vita e Nintendo Switch. O app já traz perfis de abertura para os emuladores standalone mais usados e núcleos do RetroArch, além de aceitar qualquer APK cadastrado manualmente (lista completa em [Sistemas suportados](SUPPORTED_SYSTEMS.md)). Jogos Android entram pela detecção automática do sistema ou por escolha manual na lista de pacotes instalados, útil para ports e apps fora da Play Store.
+
+- Prioridade para capas `1:1`: ao escanear a biblioteca na SteamGridDB, ScreenScraper.fr, Libretro Thumbnails, Steam CDN e Wikipedia, a busca tenta primeiro artes quadradas (`1024×1024` ou `512×512`) e só recorre a pôsteres em outros formatos quando não existe capa `1:1`.
+- Enquadramento manual sem pré-corte: na busca manual de capa ou fundo, você filtra entre `Todos`, `1:1 / 16:9` e `600×600+` (`16:9 HD`), importa imagens do próprio aparelho e move ou aplica zoom sobre a imagem inteira antes de salvar em `600×600` (`1:1`) ou `1920×1080` (`16:9`).
+- RetroAchievements integrado: preenchendo usuário e Web API Key nas configurações, o topo da tela inicial e o guia lateral passam a exibir seu avatar e a contagem de troféus desbloqueados.
+- Painéis, abertura e idioma: os blocos da tela inicial medem FPS com linha de histórico, taxa de atualização (`Hz`), uso de RAM, temperatura da bateria, espaço livre e controle conectado. O app também traz tela de abertura animada com som inicial opcional, modo launcher padrão do Android, lista de jogos ocultos restauráveis (`Gerenciar > Jogos ocultos`) e seleção de idioma em `Gerenciar > Perfil, Tema & Launcher` (`Automático (Sistema)`, que adota inglês fora de aparelhos em português, `English` ou `Português (BR)`).
 
 ---
 
-## Configuração Rápida
+## Configuração rápida
 
 1. Baixe e instale o `.apk` mais recente em [Releases](https://github.com/Mineminutos/IntoTheBox/releases/latest).
-2. Abra **Gerenciar > Pastas e ROMs**:
-   - Conceda acesso aos arquivos (ou escolha a pasta pelo seletor **Pasta SAF / SD**).
-   - Toque em **Criar pastas de consoles** para gerar a estrutura padrão em `/storage/emulated/0/ROMs` (`switch/`, `ps2/`, `gc/`, `psp/`, `gba/`, etc.) ou aponte para sua pasta atual.
-3. Coloque suas ROMs nas subpastas correspondentes e toque em **Escanear biblioteca agora**.
-4. *(Opcional)* Em **Gerenciar > Contas & Fontes**, insira suas chaves de **SteamGridDB**, **ScreenScraper.fr** e **RetroAchievements**.
+2. Abra `Gerenciar > Pastas e ROMs`, conceda acesso aos arquivos (ou escolha uma pasta pelo botão `Pasta SAF / SD`) e use `Criar pastas de consoles` se quiser gerar a estrutura padrão em `/storage/emulated/0/ROMs` (`switch/`, `ps2/`, `gc/`, `psp/`, `gba/`, etc.).
+3. Copie suas ROMs para as subpastas de cada plataforma e toque em `Escanear biblioteca agora`.
+4. Se quiser busca completa de artes e sincronização de conquistas, informe suas chaves da SteamGridDB, ScreenScraper.fr e RetroAchievements em `Gerenciar > Contas & Fontes`.
 
 ---
 
 ## Requisitos
 
-- **Mínimo**: Android 8.0 (API 26) ou superior · 2 GB de RAM · Tela em modo horizontal ou controle
-- **Recomendado**: Android 10 ou superior · 4 GB+ de RAM
+Roda a partir do Android 8.0 (API 26) com 2 GB de RAM em modo horizontal, usando controle ou tela de toque. Para bibliotecas maiores e emulação de plataformas mais pesadas, o recomendado é Android 10 ou superior com 4 GB+ de RAM.
 
 ---
 
-## Créditos e Aviso Legal
+## Créditos e aviso legal
 
-- **[RetroAchievements](https://retroachievements.org/)** — Sincronização de troféus e avatar via Web API oficial com sua chave pessoal.
-- **[SteamGridDB](https://www.steamgriddb.com/)** e **[ScreenScraper.fr](https://www.screenscraper.fr/)** — Capas `1:1` e fundos `16:9` usando suas credenciais.
-- **[Libretro Thumbnails](https://thumbnails.libretro.com/)**, **Steam Store CDN** e **[Wikipedia](https://www.wikipedia.org/)** — Fontes públicas configuráveis dentro do app.
-- Desenvolvido com **Jetpack Compose**, **Material Icons**, **Room** e **Coil**.
+Os dados de conquistas e foto de perfil vêm da Web API oficial do [RetroAchievements](https://retroachievements.org/), consultada com a chave da sua própria conta. As capas `1:1` e os fundos `16:9` vêm da [SteamGridDB](https://www.steamgriddb.com/) e do [ScreenScraper.fr](https://www.screenscraper.fr/) mediante suas credenciais, somados às bases públicas [Libretro Thumbnails](https://thumbnails.libretro.com/), Steam Store CDN e [Wikipedia](https://www.wikipedia.org/). Interface construída com Jetpack Compose, Material Icons, Room e Coil.
 
-O IntoTheBox é apenas um launcher/frontend independente. **Não inclui ROMs, arquivos de BIOS nem emuladores embutidos.**
-
-Veja também: [Sistemas Suportados](SUPPORTED_SYSTEMS.md) · [Política de Privacidade](PRIVACY_POLICY.md)
+O IntoTheBox é um frontend independente e não inclui ROMs, arquivos de BIOS, artes protegidas nem emuladores embutidos. Mais informações em [Sistemas suportados](SUPPORTED_SYSTEMS.md) e na [Política de privacidade](PRIVACY_POLICY.md).
 
 ---
 
-## Código-Fonte e Nota de Esclarecimento
+## Código-fonte e nota de esclarecimento
 
-- **Status do código-fonte**: este repositório publica apenas os lançamentos oficiais (`.apk`) e a documentação do projeto (**código fechado / release-only**). A abertura pública do código está prevista para quando o app estiver funcional e amplamente testado em uso real — provavelmente a partir da versão **2.0**. Evite abrir *issues* solicitando o código-fonte até lá.
-- **Uso de IA no desenvolvimento**: este projeto utiliza inteligência artificial e foi desenvolvido com o auxílio do **Google Antigravity**.
+Este repositório publica apenas os arquivos `.apk` de cada lançamento e a documentação de uso. O código-fonte segue fechado por enquanto, enquanto o aplicativo passa por testes em diferentes aparelhos e ajustes de estabilidade; a previsão é abrir o código quando o projeto atingir uma versão madura e amplamente testada, provavelmente na `2.0`. Evite abrir *issues* apenas para solicitar o código-fonte antes disso.
+
+Este projeto utiliza inteligência artificial e foi desenvolvido com o auxílio do Google Antigravity.

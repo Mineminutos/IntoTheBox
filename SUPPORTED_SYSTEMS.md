@@ -1,6 +1,6 @@
 # Supported Systems & Emulators · Sistemas e Emuladores Suportados
 
-IntoTheBox detects consoles by folder name inside your ROM root directory (default `/storage/emulated/0/ROMs`) or via per-system custom SAF folders configured under **Manage > Emulators**.
+IntoTheBox detects consoles by folder name inside your ROM root directory (default `/storage/emulated/0/ROMs`) or via per-system custom SAF folders configured under `Manage > Emulators`.
 
 | System / Console | Folder Name | Aliases | Supported Extensions | Built-in Emulator Profiles |
 | :--- | :--- | :--- | :--- | :--- |
@@ -30,7 +30,7 @@ IntoTheBox detects consoles by folder name inside your ROM root directory (defau
 | **Game Boy** | `gb` | `gameboy` | `.gb`, `.sgb`, `.zip`, `.7z` | Pizza Boy C / Pro, GBC.emu, My OldBoy!, Lemuroid, RetroArch (`gambatte`) |
 | **Android Games & Ports** | `android` *(virtual)* | — | Installed Android Packages | Direct native launch via Android Launcher Intent (auto-detected + manual app picker) |
 
-## Multi-disc & Custom Emulators
+## Multi-disc & custom emulators
 
-- **Disc Descriptor Priority**: When `.cue`, `.m3u`, `.gdi`, `.ccd`, or `.chd` exists alongside `.bin` / `.raw` / `.img` tracks in PS1, Saturn, Dreamcast, Mega Drive/CD, or PC Engine folders, IntoTheBox automatically hides redundant track files.
-- **Custom Emulator APKs**: Under **Manage > Emulators > Adicionar APK**, you can register any installed Android emulator fork or custom launcher package and assign it as system default or per-game override.
+- Disc descriptor priority: when `.cue`, `.m3u`, `.gdi`, `.ccd`, or `.chd` exists alongside `.bin` / `.raw` / `.img` tracks in PS1, Saturn, Dreamcast, Mega Drive/CD, or PC Engine folders, IntoTheBox automatically hides redundant track files.
+- Custom emulator APKs: under `Manage > Emulators > Add APK`, you can register any installed Android emulator fork or custom launcher package and assign it as system default or per-game override.
