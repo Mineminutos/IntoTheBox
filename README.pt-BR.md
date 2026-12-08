@@ -8,7 +8,7 @@
       <img src="https://img.shields.io/badge/Download-%C3%9Altimo%20APK-26EC46?style=for-the-badge&logo=android&logoColor=white" alt="Baixar último APK" />
     </a>
   </p>
-  <p><sub>Android 8.0+ · Paisagem · Inglês e Português (BR) · Gratuito, sem anúncios</sub></p>
+  <p><sub>Android 8.0+ · Paisagem · Inglês, Português (BR) e Espanhol · Gratuito, sem anúncios</sub></p>
 </div>
 
 ---
@@ -49,16 +49,16 @@ A varredura lê pastas dedicadas de 24 plataformas, dos sistemas 8-bit e 16-bit 
 - Prioridade para capas `1:1`: ao escanear a biblioteca na SteamGridDB, ScreenScraper.fr, Libretro Thumbnails, Steam CDN e Wikipedia, a busca tenta primeiro artes quadradas (`1024×1024` ou `512×512`) e só recorre a pôsteres em outros formatos quando não existe capa `1:1`.
 - Enquadramento manual sem pré-corte: na busca manual de capa ou fundo, você filtra entre `Todos`, `1:1 / 16:9` e `600×600+` (`16:9 HD`), importa imagens do próprio aparelho e move ou aplica zoom sobre a imagem inteira antes de salvar em `600×600` (`1:1`) ou `1920×1080` (`16:9`).
 - RetroAchievements integrado: preenchendo usuário e Web API Key nas configurações, o topo da tela inicial e o guia lateral passam a exibir seu avatar e a contagem de troféus desbloqueados.
-- Painéis, abertura e idioma: os blocos da tela inicial medem FPS com linha de histórico, taxa de atualização (`Hz`), uso de RAM, temperatura da bateria, espaço livre e controle conectado. O app também traz tela de abertura animada com som inicial opcional, modo launcher padrão do Android, lista de jogos ocultos restauráveis (`Gerenciar > Jogos ocultos`) e seleção de idioma em `Gerenciar > Perfil, Tema & Launcher` (`Automático (Sistema)`, que adota inglês fora de aparelhos em português, `English` ou `Português (BR)`).
+- Painéis, abertura, assistente inicial e idiomas: os blocos da tela inicial medem FPS com linha de histórico, taxa de atualização (`Hz`), uso de RAM, temperatura da bateria, espaço livre e controle conectado. Na primeira abertura, um assistente em 6 etapas guia idioma, nome e avatar de perfil (padrão, avatares prontos ou foto do aparelho), escolha dos emuladores que você quer na biblioteca mesmo antes de instalar o app, criação automática das pastas em `ROMs/` ou seleção manual depois, cor de destaque e conexão opcional com RetroAchievements e buscadores de capa. O aplicativo também traz tela de abertura animada com som inicial opcional, modo launcher padrão do Android, chave para ativar ou desativar cada console em `Gerenciar > Emuladores`, lista de jogos ocultos restauráveis (`Gerenciar > Jogos ocultos`) e troca de idioma em `Gerenciar > Perfil, Tema & Launcher` (`Automático (Sistema)`, que adota inglês fora de sistemas em português ou espanhol, `English`, `Português (BR)` e `Español`).
 
 ---
 
 ## Configuração rápida
 
 1. Baixe e instale o `.apk` mais recente em [Releases](https://github.com/Mineminutos/IntoTheBox/releases/latest).
-2. Abra `Gerenciar > Pastas e ROMs`, conceda acesso aos arquivos (ou escolha uma pasta pelo botão `Pasta SAF / SD`) e use `Criar pastas de consoles` se quiser gerar a estrutura padrão em `/storage/emulated/0/ROMs` (`switch/`, `ps2/`, `gc/`, `psp/`, `gba/`, etc.).
-3. Copie suas ROMs para as subpastas de cada plataforma e toque em `Escanear biblioteca agora`.
-4. Se quiser busca completa de artes e sincronização de conquistas, informe suas chaves da SteamGridDB, ScreenScraper.fr e RetroAchievements em `Gerenciar > Contas & Fontes`.
+2. Siga as 6 etapas da tela de boas-vindas ao abrir o app pela primeira vez para escolher o idioma, montar seu perfil, marcar os emuladores desejados, criar automaticamente as subpastas dentro de `ROMs/` (ou pular para apontar manualmente depois), definir a cor do sistema e conectar RetroAchievements, SteamGridDB ou ScreenScraper se quiser.
+3. Copie suas ROMs para as pastas correspondentes dentro de `/storage/emulated/0/ROMs` (`switch/`, `ps2/`, `gc/`, `psp/`, `gba/`, etc.).
+4. Se precisar alterar pastas, ativar outros consoles, adicionar chaves ou refazer o assistente inicial depois, acesse `Gerenciar`.
 
 ---
 

@@ -8,7 +8,7 @@
       <img src="https://img.shields.io/badge/Download-Latest%20APK-26EC46?style=for-the-badge&logo=android&logoColor=white" alt="Download Latest APK" />
     </a>
   </p>
-  <p><sub>Android 8.0+ · Landscape UI · English & Português (BR) · Free, no ads</sub></p>
+  <p><sub>Android 8.0+ · Landscape UI · English, Português (BR) & Español · Free, no ads</sub></p>
 </div>
 
 ---
@@ -49,16 +49,16 @@ Folder scanning covers 24 console platforms, from 8-bit and 16-bit systems (Game
 - Square `1:1` cover priority: automatic scraping queries SteamGridDB, ScreenScraper.fr, Libretro Thumbnails, Steam CDN, and Wikipedia, selecting `1024×1024` / `512×512` covers first and falling back to non-square posters only when no square cover exists.
 - Uncropped manual framing: manual artwork search lets you filter by `Size: All`, `Force: 1:1 Square` / `Force: 16:9 Wide`, or `Force: 600×600+` / `Force: 16:9 HD`, import local images from your device, and pan/zoom the full image before saving `600×600` (`1:1`) covers or `1920×1080` (`16:9`) hero backgrounds.
 - RetroAchievements trophies: sign in with your RetroAchievements username and Web API Key under `Manage > Accounts & Sources` to show your avatar and unlocked trophy count on Home and in the Quick Guide.
-- Telemetry, boot splash & languages: bottom tiles show real-time FPS with a sparkline, display refresh rate (`Hz`), RAM usage, battery temperature, free space, clock, and connected controller status. The app also includes an animated boot splash with an optional startup chime, an optional Android home launcher toggle, recoverable hidden games under `Manage > Hidden Games`, and language selection under `Manage > Profile, Theme & Launcher` (`Auto (System)`, which defaults to English outside Portuguese locales, `English`, or `Português (BR)`).
+- Telemetry, first-boot setup & languages: bottom tiles show real-time FPS with a sparkline, display refresh rate (`Hz`), RAM usage, battery temperature, free space, clock, and connected controller status. First launch greets new users with a 6-step guided setup (language, player profile with built-in avatars or gallery photos, emulator selection including platforms to install later, automatic `ROMs/` subfolder creation or manual mapping later, accent color, and optional RetroAchievements/scraper login). You also get an animated boot splash with an optional startup chime, an Android home launcher toggle, per-system enable switches, recoverable hidden games (`Manage > Hidden Games`), and language selection under `Manage > Profile, Theme & Launcher` (`Auto (System)`, defaulting to English outside Portuguese and Spanish locales, `English`, `Português (BR)`, or `Español`).
 
 ---
 
 ## Quick setup
 
 1. Download and install the latest `.apk` from [Releases](https://github.com/Mineminutos/IntoTheBox/releases/latest).
-2. Open `Manage > Folders & ROMs`, grant All Files Access (or pick a folder using the `SAF / SD Folder` button), and tap `Create console folders` to generate standard subfolders inside `/storage/emulated/0/ROMs` (`switch/`, `ps2/`, `gc/`, `psp/`, `gba/`, etc.).
-3. Place your legally obtained ROMs into their matching console folders and tap `Scan library now`.
-4. Connect your SteamGridDB API key, ScreenScraper.fr credentials, and RetroAchievements Web API key under `Manage > Accounts & Sources` if you want full artwork scraping and trophy sync.
+2. Follow the 6-step welcome wizard on first launch to pick your language, create a profile, choose which emulators appear in your library, create `ROMs/` folders automatically (or leave folder mapping for later), pick an accent color, and optionally connect RetroAchievements, SteamGridDB, or ScreenScraper.
+3. Place your legally obtained ROMs into their matching console subfolders inside `/storage/emulated/0/ROMs` (such as `switch/`, `ps2/`, `gc/`, `psp/`, `gba/`).
+4. Adjust folders, enabled systems, accounts, or run the setup wizard again anytime under `Manage`.
 
 ---
 
