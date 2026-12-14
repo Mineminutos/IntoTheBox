@@ -2,7 +2,7 @@
   <img src="assets/intothebox-logo.png" width="96" alt="IntoTheBox Logo" />
   <h1>IntoTheBox</h1>
   <p>A landscape Android frontend for emulators and native games, built for both gamepad and touchscreen.</p>
-  <p><strong>English</strong> · <a href="README.pt-BR.md">Português (BR)</a></p>
+  <p><strong>English</strong> · <a href="README.pt-BR.md">Português (BR)</a> · <a href="https://mineminutos.github.io/IntoTheBox/">Official Website</a></p>
   <p>
     <a href="https://github.com/Mineminutos/IntoTheBox/releases/latest">
       <img src="https://img.shields.io/badge/Download-Latest%20APK-26EC46?style=for-the-badge&logo=android&logoColor=white" alt="Download Latest APK" />

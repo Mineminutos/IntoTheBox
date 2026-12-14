@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>IntoTheBox — Frontend Android para Emuladores e Jogos Nativos</title>
+  <meta name="description" content="IntoTheBox organiza seus emuladores e jogos nativos do Android numa interface horizontal para controle e tela de toque. Capas 1:1, RetroAchievements, 24 consoles e zero anúncios." />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <meta name="theme-color" content="#080A0C" />
+  <link rel="canonical" href="https://mineminutos.github.io/IntoTheBox/pt-br/" />
+  <link rel="alternate" hreflang="en" href="https://mineminutos.github.io/IntoTheBox/" />
+  <link rel="alternate" hreflang="pt-BR" href="https://mineminutos.github.io/IntoTheBox/pt-br/" />
+  <link rel="alternate" hreflang="es" href="https://mineminutos.github.io/IntoTheBox/es/" />
+  <link rel="alternate" hreflang="x-default" href="https://mineminutos.github.io/IntoTheBox/" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="IntoTheBox" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:title" content="IntoTheBox — Frontend Android para Emuladores e Jogos Nativos" />
+  <meta property="og:description" content="IntoTheBox organiza seus emuladores e jogos nativos do Android numa interface horizontal para controle e tela de toque. Capas 1:1, RetroAchievements, 24 consoles e zero anúncios." />
+  <meta property="og:url" content="https://mineminutos.github.io/IntoTheBox/pt-br/" />
+  <meta property="og:image" content="https://mineminutos.github.io/IntoTheBox/assets/og-card.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="IntoTheBox — Frontend Android para Emuladores e Jogos Nativos" />
+  <meta name="twitter:description" content="IntoTheBox organiza seus emuladores e jogos nativos do Android numa interface horizontal para controle e tela de toque. Capas 1:1, RetroAchievements, 24 consoles e zero anúncios." />
+  <meta name="twitter:image" content="https://mineminutos.github.io/IntoTheBox/assets/og-card.png" />
+
+  <link rel="icon" type="image/png" sizes="64x64" href="../assets/favicon-64.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../assets/apple-touch-icon.png" />
+  <link rel="stylesheet" href="../assets/styles.css" />
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "IntoTheBox",
+      "url": "https://mineminutos.github.io/IntoTheBox/",
+      "inLanguage": "pt-BR"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "IntoTheBox",
+      "applicationCategory": "GameApplication",
+      "operatingSystem": "Android 8.0+",
+      "softwareVersion": "1.2.0",
+      "description": "IntoTheBox organiza seus emuladores e jogos nativos do Android numa interface horizontal para controle e tela de toque. Capas 1:1, RetroAchievements, 24 consoles e zero anúncios.",
+      "url": "https://mineminutos.github.io/IntoTheBox/pt-br/",
+      "downloadUrl": "https://github.com/Mineminutos/IntoTheBox/releases/latest",
+      "image": "https://mineminutos.github.io/IntoTheBox/assets/og-card.png",
+      "screenshot": [
+        "https://mineminutos.github.io/IntoTheBox/assets/screens/preview-home-pt.jpg",
+        "https://mineminutos.github.io/IntoTheBox/assets/screens/preview-library-pt.jpg",
+        "https://mineminutos.github.io/IntoTheBox/assets/screens/preview-guide-pt.jpg",
+        "https://mineminutos.github.io/IntoTheBox/assets/screens/preview-artwork-crop-pt.jpg"
+      ],
+      "inLanguage": [
+        "en",
+        "pt-BR",
+        "es"
+      ],
+      "author": {
+        "@type": "Person",
+        "name": "Mineminutos",
+        "url": "https://github.com/Mineminutos"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "O IntoTheBox já vem com ROMs, BIOS ou emuladores instalados?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não. O IntoTheBox funciona apenas como frontend e organizador de biblioteca. Você instala os emuladores no Android e aponta suas pastas de jogos."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Em quais aparelhos ele roda bem?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Qualquer aparelho com Android 8.0 ou superior e 2 GB de RAM em modo paisagem, como portáteis dedicados (AYN Odin, Retroid Pocket), tablets e celulares com controle USB-C ou Bluetooth. Para bibliotecas grandes e consoles mais pesados, 4 GB+ de RAM e Android 10+ ajudam bastante."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "O código-fonte já está público?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ainda não. Enquanto o app passa por testes práticos em diferentes portáteis e ajustes de estabilidade, o repositório publica os APKs de lançamento e a documentação. O código deve abrir quando o projeto chegar à versão 2.0."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Atualizar por cima apaga minhas capas ou chaves salvas?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não. Instalar o APK mais novo por cima da v1.0.0 ou v1.1.0 preserva biblioteca, capas recortadas, pastas mapeadas e chaves de API."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Ir para o conteúdo</a>
+
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="brand" href="#top">
+        <img class="brand-logo" src="../assets/intothebox-logo.png" width="30" height="30" alt="" />
+        <span>IntoTheBox</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#interface">Interface</a></li>
+        <li><a href="#controls">Controles</a></li>
+        <li><a href="#systems">Sistemas</a></li>
+        <li><a href="#setup">Configuração</a></li>
+        <li><a href="#faq">Dúvidas</a></li>
+      </ul>
+      <div class="nav-actions">
+        
+    <nav class="lang-switch" aria-label="Language">
+      <a href="../" hreflang="en">EN</a>
+      <a href="../pt-br/" hreflang="pt-BR" aria-current="page">PT-BR</a>
+      <a href="../es/" hreflang="es">ES</a>
+    </nav>
+        <a class="nav-repo" href="https://github.com/Mineminutos/IntoTheBox" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        <button type="button" id="mobile-nav-btn" class="mobile-nav-btn" aria-expanded="false" aria-controls="mobile-drawer">Menu</button>
+      </div>
+    </div>
+    <div id="mobile-drawer" class="mobile-drawer">
+      <div class="container">
+        <ul class="mobile-drawer-links">
+          <li><a href="#interface">Interface</a></li>
+          <li><a href="#controls">Controles</a></li>
+          <li><a href="#systems">Sistemas</a></li>
+          <li><a href="#setup">Configuração</a></li>
+          <li><a href="#faq">Dúvidas</a></li>
+          <li><a href="https://github.com/Mineminutos/IntoTheBox" target="_blank" rel="noopener noreferrer">GitHub ↗</a></li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="container">
+        <div class="hero-head">
+          <p class="hero-eyebrow"><span class="hero-dot" aria-hidden="true"></span><span>Android 8.0+ · Modo Paisagem</span></p>
+          <h1>IntoTheBox: seus emuladores e jogos no Android</h1>
+          <p class="hero-sub">Reúna ROMs e jogos do Android numa tela horizontal responsiva, feita para controle físico e toque em dois passos.</p>
+          <div class="hero-cta-row">
+            <a class="btn-primary" href="https://github.com/Mineminutos/IntoTheBox/releases/latest" target="_blank" rel="noopener noreferrer">Baixar último APK (v1.2.0)</a>
+            <a class="btn-quiet" href="https://github.com/Mineminutos/IntoTheBox" target="_blank" rel="noopener noreferrer">Ver lançamentos no GitHub</a>
+          </div>
+          <p class="hero-specs"><span class="spec-item">24 consoles + Android nativo</span><span class="spec-sep" aria-hidden="true">·</span><span class="spec-item">Capas quadradas 1:1</span><span class="spec-sep" aria-hidden="true">·</span><span class="spec-item">RetroAchievements</span></p>
+        </div>
+
+        <div class="console-stage-wrap" id="hero-bezel">
+          <div class="console-bezel">
+            <div class="console-screen">
+              <img class="is-active" src="../assets/screens/preview-home-pt.jpg" width="1600" height="720" fetchpriority="high" decoding="sync" alt="Tela inicial do IntoTheBox mostrando fundo 16:9 do jogo selecionado, capas 1:1 e medidores de FPS, RAM, temperatura e controle." />
+            </div>
+          </div>
+          <div class="hero-bezel-meta">
+            <span>Tela inicial real · Fundo 16:9 dinâmico com FPS, RAM, temperatura e relógio</span>
+            <span class="mono-tag">Grátis · Sem anúncios · Código abre na v2.0</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band band--surface" id="interface">
+      <div class="container">
+        <div class="section-header-inline">
+          <div>
+            <p class="section-kicker">Por dentro do aplicativo</p>
+            <h2 class="section-title">Quatro telas principais com foco sempre visível</h2>
+            <p class="section-lead">Navegue pelas telas reais pensadas para portáteis Android, tablets e celulares com controle.</p>
+          </div>
+        </div>
+
+        <div class="screen-tabs" role="tablist" aria-label="Quatro telas principais com foco sempre visível">
+          <span class="tab-indicator" aria-hidden="true"></span>
+          <button type="button" class="screen-tab" role="tab" aria-selected="false" data-title="Painel inicial e telemetria ao vivo" data-desc="Exibe os últimos jogos abertos com papel de parede 16:9 por título, contagem de troféus do RetroAchievements e blocos inferiores com FPS, Hz da tela, RAM, temperatura da bateria e espaço livre.">01 Início</button>
+          <button type="button" class="screen-tab" role="tab" aria-selected="true" data-title="Biblioteca completa em capas 1:1" data-desc="Alterne a grade entre 4, 5 ou 6 colunas com barra lateral dos consoles ativos, favoritos, jogos sem arte, busca instantânea e anel de armazenamento disponível.">02 Biblioteca</button>
+          <button type="button" class="screen-tab" role="tab" aria-selected="false" data-title="Guia lateral flutuante" data-desc="Aperte o botão Guia em qualquer tela para abrir os jogos recentes, verificar quais emuladores estão instalados no aparelho ou trocar a cor de destaque sem sair do lugar.">03 Guia rápido</button>
+          <button type="button" class="screen-tab" role="tab" aria-selected="false" data-title="Busca online e recorte livre sem pré-corte" data-desc="Filtre artes na SteamGridDB, ScreenScraper, Libretro Thumbnails e Wikipedia por proporção ou importe da galeria com zoom e arraste antes de salvar em 600x600 ou 1920x1080.">04 Editor de arte</button>
+        </div>
+
+        <div class="inspector-grid">
+          <div class="inspector-frame">
+            <div class="console-screen" id="walkthrough-screen">
+              <img src="../assets/screens/preview-home-pt.jpg" width="1600" height="720" loading="eager" decoding="async" alt="Tela inicial do IntoTheBox em português exibindo capas recentes, FPS ao vivo, uso de RAM e status do controle." />
+                <img src="../assets/screens/preview-library-pt.jpg" width="1600" height="720" loading="eager" decoding="async" alt="Biblioteca completa do IntoTheBox com grade de capas quadradas, filtro lateral por console e anel de espaço livre." class="is-active" />
+                <img src="../assets/screens/preview-guide-pt.jpg" width="1600" height="720" loading="eager" decoding="async" alt="Painel flutuante do Guia rápido aberto sobre o fundo da tela inicial." />
+                <img src="../assets/screens/preview-artwork-crop-pt.jpg" width="1600" height="720" loading="eager" decoding="async" alt="Editor manual de capas do IntoTheBox ajustando enquadramento 600x600 com controle deslizante de zoom." />
+            </div>
+          </div>
+
+          <div class="inspector-panel" aria-live="polite">
+            <span class="walkthrough-counter" id="wt-counter">02 / 04</span>
+            <h3 id="wt-title">Biblioteca completa em capas 1:1</h3>
+            <p id="wt-desc">Alterne a grade entre 4, 5 ou 6 colunas com barra lateral dos consoles ativos, favoritos, jogos sem arte, busca instantânea e anel de armazenamento disponível.</p>
+            <div class="bumper-row">
+              <button type="button" id="wt-prev" class="bumper-btn">LB · Anterior</button>
+              <button type="button" id="wt-next" class="bumper-btn">RB · Próxima</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band band--void" id="controls">
+      <div class="container">
+        <div class="section-header-inline">
+          <div>
+            <p class="section-kicker">Controle e tela de toque</p>
+            <h2 class="section-title">Mapeado para joystick e protegido contra toques acidentais</h2>
+            <p class="section-lead">Todos os menus respondem ao D-Pad e analógico esquerdo; na tela de toque, rolar a biblioteca nunca abre um jogo por engano.</p>
+          </div>
+        </div>
+
+        <div class="controls-grid">
+          <ul class="bindings-list">
+          <li>
+            <span class="key-badge">D-Pad / AE</span>
+            <span class="binding-desc">Move a borda iluminada entre jogos, abas e janelas</span>
+          </li>
+          <li>
+            <span class="key-badge">A / Confirmar</span>
+            <span class="binding-desc">Abre o jogo focado ou aplica a opção selecionada</span>
+          </li>
+          <li>
+            <span class="key-badge">Menu / Start</span>
+            <span class="binding-desc">Chama o menu de opções do jogo para renomear ou ocultar</span>
+          </li>
+          <li>
+            <span class="key-badge">View / Select</span>
+            <span class="binding-desc">Troca qual emulador abre o jogo selecionado</span>
+          </li>
+          <li>
+            <span class="key-badge">X</span>
+            <span class="binding-desc">Marca ou remove o jogo dos favoritos</span>
+          </li>
+          <li>
+            <span class="key-badge">Y</span>
+            <span class="binding-desc">Salta direto para o campo de busca da biblioteca</span>
+          </li>
+          <li>
+            <span class="key-badge">LB / RB</span>
+            <span class="binding-desc">Alterna entre Todos, Recentes, Favoritos e Sem arte</span>
+          </li>
+          <li>
+            <span class="key-badge">Guia</span>
+            <span class="binding-desc">Abre ou fecha o painel lateral flutuante</span>
+          </li>
+          </ul>
+
+          <div class="touch-note">
+            <div class="touch-copy">
+              <h3>Toque seguro em duas etapas</h3>
+              <p>O primeiro toque só seleciona o card e atualiza o fundo 16:9. O segundo toque inicia o jogo, enquanto segurar o dedo chama as opções. Assim a rolagem na lista segue rápida sem aberturas involuntárias.</p>
+            </div>
+
+            <div class="theme-studio">
+              <div class="theme-bar-head">
+                <span class="theme-bar-title">Teste as cores de destaque do sistema</span>
+                <span class="theme-active-name" id="theme-active-name">Verde Neon (#26EC46)</span>
+              </div>
+              <div class="swatch-row">
+              <button type="button" class="swatch-btn" aria-pressed="true" data-hex="#26EC46" data-glow="rgba(38, 236, 70, 0.22)" data-soft="rgba(38, 236, 70, 0.12)" data-line="rgba(38, 236, 70, 0.45)" data-label="Verde Neon">
+                <span class="swatch-chip" style="--swatch-color:#26EC46;"></span>
+                <span>Verde Neon</span>
+              </button>
+              <button type="button" class="swatch-btn" aria-pressed="false" data-hex="#4DA6FF" data-glow="rgba(77, 166, 255, 0.22)" data-soft="rgba(77, 166, 255, 0.12)" data-line="rgba(77, 166, 255, 0.45)" data-label="Azul Elétrico">
+                <span class="swatch-chip" style="--swatch-color:#4DA6FF;"></span>
+                <span>Azul Elétrico</span>
+              </button>
+              <button type="button" class="swatch-btn" aria-pressed="false" data-hex="#FF5C61" data-glow="rgba(255, 92, 97, 0.22)" data-soft="rgba(255, 92, 97, 0.12)" data-line="rgba(255, 92, 97, 0.45)" data-label="Vermelho Carmesim">
+                <span class="swatch-chip" style="--swatch-color:#FF5C61;"></span>
+                <span>Vermelho Carmesim</span>
+              </button>
+              <button type="button" class="swatch-btn" aria-pressed="false" data-hex="#A98CFF" data-glow="rgba(169, 140, 255, 0.22)" data-soft="rgba(169, 140, 255, 0.12)" data-line="rgba(169, 140, 255, 0.45)" data-label="Roxo Cósmico">
+                <span class="swatch-chip" style="--swatch-color:#A98CFF;"></span>
+                <span>Roxo Cósmico</span>
+              </button>
+              <button type="button" class="swatch-btn" aria-pressed="false" data-hex="#F2C94C" data-glow="rgba(242, 201, 76, 0.22)" data-soft="rgba(242, 201, 76, 0.12)" data-line="rgba(242, 201, 76, 0.45)" data-label="Dourado">
+                <span class="swatch-chip" style="--swatch-color:#F2C94C;"></span>
+                <span>Dourado</span>
+              </button>
+              <button type="button" class="swatch-btn" aria-pressed="false" data-hex="#EAEFEF" data-glow="rgba(234, 239, 239, 0.20)" data-soft="rgba(234, 239, 239, 0.10)" data-line="rgba(234, 239, 239, 0.42)" data-label="Branco Lunar">
+                <span class="swatch-chip" style="--swatch-color:#EAEFEF;"></span>
+                <span>Branco Lunar</span>
+              </button>
+              </div>
+              <div class="halo-preview" aria-live="polite">
+                <div class="halo-preview-left">
+                  <span class="halo-dot-tile" aria-hidden="true">1:1</span>
+                  <div>
+                    <div class="halo-preview-label">Prévia da borda de foco</div>
+                    <div class="halo-preview-sub" id="halo-theme-name">Verde Neon (#26EC46)</div>
+                  </div>
+                </div>
+                <span class="halo-action-pill">A · Abrir</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band band--surface" id="systems">
+      <div class="container">
+        <div class="section-header-inline">
+          <div>
+            <p class="section-kicker">Consoles e perfis de abertura</p>
+            <h2 class="section-title">24 plataformas de console + jogos Android nativos</h2>
+            <p class="section-lead">A varredura reconhece as subpastas da raiz de ROMs e já traz perfis de abertura para os principais emuladores standalone, núcleos do RetroArch e qualquer APK cadastrado manualmente.</p>
+          </div>
+        </div>
+
+        <div class="systems-toolbar">
+          <div class="filter-pills" role="group" aria-label="Consoles e perfis de abertura">
+            <span class="filter-indicator" aria-hidden="true"></span>
+          <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">Todos (25)</button>
+          <button type="button" class="filter-btn" data-filter="modern" aria-pressed="false">3D e Mesa</button>
+          <button type="button" class="filter-btn" data-filter="handheld" aria-pressed="false">Portáteis</button>
+          <button type="button" class="filter-btn" data-filter="retro" aria-pressed="false">8 e 16 bits</button>
+          <button type="button" class="filter-btn" data-filter="arcade-android" aria-pressed="false">Arcade e Android</button>
+          </div>
+          <div class="search-box">
+            <label class="sr-only" for="systems-search">Filtrar sistemas suportados</label>
+            <input id="systems-search" class="search-input" type="search" placeholder="Buscar console, extensão (.nsp, .chd) ou emulador (NetherSX2, Eden)..." autocomplete="off" />
+            <button type="button" id="search-clear-btn" class="search-clear-btn" aria-label="Limpar busca" hidden>×</button>
+          </div>
+        </div>
+
+        <div class="systems-count-row">
+          <span>Mostrando</span>
+          <strong id="systems-visible-count">10 / 25</strong>
+          <span>plataformas</span>
+        </div>
+
+        <div class="systems-table-wrap">
+          <table class="systems-table">
+            <thead>
+              <tr>
+                <th>Sistema / Console</th>
+                <th>Pasta</th>
+                <th>Extensões aceitas</th>
+                <th>Perfis de emuladores</th>
+              </tr>
+            </thead>
+            <tbody id="systems-tbody">
+      <tr data-cat="modern" data-search="nintendo switch switch nsw, nintendo_switch, nintendoswitch .nsp .xci .nca .nro .nso .nsz .xcz eden, citron, sudachi, yuzu / ea, suyu, uzuy / nyushu, skyline / strato">
+        <td class="sys-name">Nintendo Switch</td>
+        <td class="sys-folder"><code>switch</code></td>
+        <td class="sys-ext">.nsp .xci .nca .nro .nso .nsz .xcz</td>
+        <td class="sys-emu">Eden, Citron, Sudachi, Yuzu / EA, Suyu, Uzuy / Nyushu, Skyline / Strato</td>
+      </tr>
+      <tr data-cat="modern" data-search="nintendo wii u wiiu wii_u .wua .wux .wud .rpx .wuhb cemu">
+        <td class="sys-name">Nintendo Wii U</td>
+        <td class="sys-folder"><code>wiiu</code></td>
+        <td class="sys-ext">.wua .wux .wud .rpx .wuhb</td>
+        <td class="sys-emu">Cemu</td>
+      </tr>
+      <tr data-cat="modern" data-search="playstation 2 ps2 playstation2, playstation_2 .iso .chd .cso .bin .gz .isz nethersx2 / aethersx2, play!">
+        <td class="sys-name">PlayStation 2</td>
+        <td class="sys-folder"><code>ps2</code></td>
+        <td class="sys-ext">.iso .chd .cso .bin .gz .isz</td>
+        <td class="sys-emu">NetherSX2 / AetherSX2, Play!</td>
+      </tr>
+      <tr data-cat="modern" data-search="gamecube gc gamecube, ngc .iso .rvz .gcz .ciso .wia .dol .elf .m3u dolphin, dolphin mmjr / mmjr2, retroarch (dolphin)">
+        <td class="sys-name">GameCube</td>
+        <td class="sys-folder"><code>gc</code></td>
+        <td class="sys-ext">.iso .rvz .gcz .ciso .wia .dol .elf .m3u</td>
+        <td class="sys-emu">Dolphin, Dolphin MMJR / MMJR2, RetroArch (dolphin)</td>
+      </tr>
+      <tr data-cat="modern" data-search="nintendo wii wii wii .iso .wbfs .rvz .gcz .wia .ciso .wad .dol dolphin, dolphin mmjr / mmjr2, retroarch (dolphin)">
+        <td class="sys-name">Nintendo Wii</td>
+        <td class="sys-folder"><code>wii</code></td>
+        <td class="sys-ext">.iso .wbfs .rvz .gcz .wia .ciso .wad .dol</td>
+        <td class="sys-emu">Dolphin, Dolphin MMJR / MMJR2, RetroArch (dolphin)</td>
+      </tr>
+      <tr data-cat="modern" data-search="playstation 1 psx ps1, psone, playstation .chd .cue .pbp .m3u .iso .img .ccd .bin duckstation, epsxe, lemuroid, retroarch (swanstation, pcsx_rearmed)">
+        <td class="sys-name">PlayStation 1</td>
+        <td class="sys-folder"><code>psx</code></td>
+        <td class="sys-ext">.chd .cue .pbp .m3u .iso .img .ccd .bin</td>
+        <td class="sys-emu">DuckStation, ePSXe, Lemuroid, RetroArch (swanstation, pcsx_rearmed)</td>
+      </tr>
+      <tr data-cat="modern" data-search="nintendo 64 n64 nintendo64 .z64 .n64 .v64 .ndd .zip .7z m64plus fz / pro, lemuroid, retroarch (mupen64plus_next_gles3)">
+        <td class="sys-name">Nintendo 64</td>
+        <td class="sys-folder"><code>n64</code></td>
+        <td class="sys-ext">.z64 .n64 .v64 .ndd .zip .7z</td>
+        <td class="sys-emu">M64Plus FZ / Pro, Lemuroid, RetroArch (mupen64plus_next_gles3)</td>
+      </tr>
+      <tr data-cat="modern" data-search="dreamcast dreamcast dc .chd .cdi .gdi .cue .m3u .zip redream, flycast, retroarch (flycast)">
+        <td class="sys-name">Dreamcast</td>
+        <td class="sys-folder"><code>dreamcast</code></td>
+        <td class="sys-ext">.chd .cdi .gdi .cue .m3u .zip</td>
+        <td class="sys-emu">Redream, Flycast, RetroArch (flycast)</td>
+      </tr>
+      <tr data-cat="modern" data-search="sega saturn saturn segasaturn .chd .cue .ccd .mds .m3u .iso .zip yaba sanshiro 2, saturn.emu, retroarch (yabause)">
+        <td class="sys-name">Sega Saturn</td>
+        <td class="sys-folder"><code>saturn</code></td>
+        <td class="sys-ext">.chd .cue .ccd .mds .m3u .iso .zip</td>
+        <td class="sys-emu">Yaba Sanshiro 2, Saturn.emu, RetroArch (yabause)</td>
+      </tr>
+      <tr data-cat="handheld" data-search="nintendo 3ds 3ds n3ds, nintendo_3ds .3ds .cci .cxi .cia .app .3dsx azahar / lime3ds, citra mmj / mandarine, citra, retroarch (citra)">
+        <td class="sys-name">Nintendo 3DS</td>
+        <td class="sys-folder"><code>3ds</code></td>
+        <td class="sys-ext">.3ds .cci .cxi .cia .app .3dsx</td>
+        <td class="sys-emu">Azahar / Lime3DS, Citra MMJ / Mandarine, Citra, RetroArch (citra)</td>
+      </tr>
+      <tr data-cat="handheld" data-search="ps vita psvita vita .vpk .zip vita3k">
+        <td class="sys-name">PS Vita</td>
+        <td class="sys-folder"><code>psvita</code></td>
+        <td class="sys-ext">.vpk .zip</td>
+        <td class="sys-emu">Vita3K</td>
+      </tr>
+      <tr data-cat="handheld" data-search="playstation portable psp psp .iso .cso .pbp .chd .elf ppsspp / ppsspp gold, lemuroid, retroarch (ppsspp)">
+        <td class="sys-name">PlayStation Portable</td>
+        <td class="sys-folder"><code>psp</code></td>
+        <td class="sys-ext">.iso .cso .pbp .chd .elf</td>
+        <td class="sys-emu">PPSSPP / PPSSPP Gold, Lemuroid, RetroArch (ppsspp)</td>
+      </tr>
+      <tr data-cat="handheld" data-search="nintendo ds nds ds, nintendods .nds .dsi .ids .zip .7z melonds, drastic, lemuroid, retroarch (melondsds)">
+        <td class="sys-name">Nintendo DS</td>
+        <td class="sys-folder"><code>nds</code></td>
+        <td class="sys-ext">.nds .dsi .ids .zip .7z</td>
+        <td class="sys-emu">melonDS, DraStic, Lemuroid, RetroArch (melondsds)</td>
+      </tr>
+      <tr data-cat="handheld" data-search="game boy advance gba gba .gba .agb .bin .zip .7z pizza boy a / pro, gba.emu, my boy!, lemuroid, retroarch (mgba, vbam, gpsp)">
+        <td class="sys-name">Game Boy Advance</td>
+        <td class="sys-folder"><code>gba</code></td>
+        <td class="sys-ext">.gba .agb .bin .zip .7z</td>
+        <td class="sys-emu">Pizza Boy A / Pro, GBA.emu, My Boy!, Lemuroid, RetroArch (mgba, vbam, gpsp)</td>
+      </tr>
+      <tr data-cat="handheld" data-search="game boy color gbc gbc .gbc .cgb .zip .7z pizza boy c / pro, gbc.emu, my oldboy!, lemuroid, retroarch (gambatte)">
+        <td class="sys-name">Game Boy Color</td>
+        <td class="sys-folder"><code>gbc</code></td>
+        <td class="sys-ext">.gbc .cgb .zip .7z</td>
+        <td class="sys-emu">Pizza Boy C / Pro, GBC.emu, My OldBoy!, Lemuroid, RetroArch (gambatte)</td>
+      </tr>
+      <tr data-cat="handheld" data-search="game boy gb gameboy .gb .sgb .zip .7z pizza boy c / pro, gbc.emu, my oldboy!, lemuroid, retroarch (gambatte)">
+        <td class="sys-name">Game Boy</td>
+        <td class="sys-folder"><code>gb</code></td>
+        <td class="sys-ext">.gb .sgb .zip .7z</td>
+        <td class="sys-emu">Pizza Boy C / Pro, GBC.emu, My OldBoy!, Lemuroid, RetroArch (gambatte)</td>
+      </tr>
+      <tr data-cat="handheld" data-search="game gear gamegear gg .gg .zip .7z md.emu, lemuroid, retroarch (genesis_plus_gx)">
+        <td class="sys-name">Game Gear</td>
+        <td class="sys-folder"><code>gamegear</code></td>
+        <td class="sys-ext">.gg .zip .7z</td>
+        <td class="sys-emu">MD.emu, Lemuroid, RetroArch (genesis_plus_gx)</td>
+      </tr>
+      <tr data-cat="retro" data-search="super nintendo (snes) snes sfc, supernintendo .sfc .smc .fig .swc .bs .zip .7z snes9x ex+, lemuroid, retroarch (snes9x)">
+        <td class="sys-name">Super Nintendo (SNES)</td>
+        <td class="sys-folder"><code>snes</code></td>
+        <td class="sys-ext">.sfc .smc .fig .swc .bs .zip .7z</td>
+        <td class="sys-emu">Snes9x EX+, Lemuroid, RetroArch (snes9x)</td>
+      </tr>
+      <tr data-cat="retro" data-search="mega drive / genesis megadrive genesis, md, megacd, segacd .md .gen .smd .bin .68k .chd .cue .zip .7z md.emu, lemuroid, retroarch (genesis_plus_gx)">
+        <td class="sys-name">Mega Drive / Genesis</td>
+        <td class="sys-folder"><code>megadrive</code></td>
+        <td class="sys-ext">.md .gen .smd .bin .68k .chd .cue .zip .7z</td>
+        <td class="sys-emu">MD.emu, Lemuroid, RetroArch (genesis_plus_gx)</td>
+      </tr>
+      <tr data-cat="retro" data-search="master system mastersystem sms .sms .sg .zip .7z md.emu, lemuroid, retroarch (genesis_plus_gx)">
+        <td class="sys-name">Master System</td>
+        <td class="sys-folder"><code>mastersystem</code></td>
+        <td class="sys-ext">.sms .sg .zip .7z</td>
+        <td class="sys-emu">MD.emu, Lemuroid, RetroArch (genesis_plus_gx)</td>
+      </tr>
+      <tr data-cat="retro" data-search="nintendo (nes) nes famicom, fc .nes .unf .unif .fds .zip .7z nes.emu, lemuroid, retroarch (fceumm)">
+        <td class="sys-name">Nintendo (NES)</td>
+        <td class="sys-folder"><code>nes</code></td>
+        <td class="sys-ext">.nes .unf .unif .fds .zip .7z</td>
+        <td class="sys-emu">NES.emu, Lemuroid, RetroArch (fceumm)</td>
+      </tr>
+      <tr data-cat="retro" data-search="pc engine / turbografx pcengine tg16, pce .pce .sgx .chd .cue .zip .7z pce.emu, lemuroid, retroarch (mednafen_pce_fast)">
+        <td class="sys-name">PC Engine / TurboGrafx</td>
+        <td class="sys-folder"><code>pcengine</code></td>
+        <td class="sys-ext">.pce .sgx .chd .cue .zip .7z</td>
+        <td class="sys-emu">PCE.emu, Lemuroid, RetroArch (mednafen_pce_fast)</td>
+      </tr>
+      <tr data-cat="retro" data-search="atari 2600 atari2600 2600 .a26 .bin .zip .7z 2600.emu, lemuroid, retroarch (stella)">
+        <td class="sys-name">Atari 2600</td>
+        <td class="sys-folder"><code>atari2600</code></td>
+        <td class="sys-ext">.a26 .bin .zip .7z</td>
+        <td class="sys-emu">2600.emu, Lemuroid, RetroArch (stella)</td>
+      </tr>
+      <tr data-cat="arcade-android" data-search="arcade / fba / mame arcade fbneo, fba, mame, neogeo .zip .7z .chd mame4droid, lemuroid, retroarch (fbneo, mame2003_plus)">
+        <td class="sys-name">Arcade / FBA / MAME</td>
+        <td class="sys-folder"><code>arcade</code></td>
+        <td class="sys-ext">.zip .7z .chd</td>
+        <td class="sys-emu">MAME4droid, Lemuroid, RetroArch (fbneo, mame2003_plus)</td>
+      </tr>
+      <tr data-cat="arcade-android" data-search="android games &amp; ports android virtual / native apps installed apks direct native launchintent + manual app picker for sideloaded ports">
+        <td class="sys-name">Android Games &amp; Ports</td>
+        <td class="sys-folder"><code>android</code></td>
+        <td class="sys-ext">Installed APKs</td>
+        <td class="sys-emu">Direct native launchIntent + manual app picker for sideloaded ports</td>
+      </tr>
+            </tbody>
+          </table>
+          <div id="systems-empty" class="empty-systems" hidden>
+            <p>Nenhum sistema encontrado com esse termo.</p>
+            <button type="button" id="systems-reset" class="empty-reset">Limpar filtro</button>
+          </div>
+        </div>
+
+        <div class="systems-expand-wrap" id="systems-expand-wrap">
+          <button type="button" id="systems-expand-btn" class="btn-quiet" data-expand-label="Mostrar todas as 25 plataformas ↓" data-collapse-label="Recolher lista ↑">Mostrar todas as 25 plataformas ↓</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="band band--void" id="setup">
+      <div class="container">
+        <div class="section-header-inline">
+          <div>
+            <p class="section-kicker">Primeira inicialização</p>
+            <h2 class="section-title">Configuração guiada em 6 etapas logo ao abrir</h2>
+            <p class="section-lead">Quem instala o app passa por um assistente rápido no controle antes de cair no painel principal.</p>
+          </div>
+        </div>
+
+        <div class="setup-layout">
+          <ol class="setup-steps">
+          <li class="setup-step">
+            <span class="step-num" aria-hidden="true">01</span>
+            <div>
+              <h3>Escolha o idioma</h3>
+              <p>Selecione Automático (Sistema), Português (BR), English ou Español; menus, datas e avisos mudam na hora.</p>
+            </div>
+          </li>
+          <li class="setup-step">
+            <span class="step-num" aria-hidden="true">02</span>
+            <div>
+              <h3>Monte seu perfil</h3>
+              <p>Digite seu nome de jogador e escolha o ícone padrão, um dos seis avatares prontos ou foto da galeria.</p>
+            </div>
+          </li>
+          <li class="setup-step">
+            <span class="step-num" aria-hidden="true">03</span>
+            <div>
+              <h3>Marque os emuladores</h3>
+              <p>Escolha os consoles desejados mesmo que você ainda não tenha instalado todos os emuladores no aparelho.</p>
+            </div>
+          </li>
+          <li class="setup-step">
+            <span class="step-num" aria-hidden="true">04</span>
+            <div>
+              <h3>Crie as pastas ou deixe para depois</h3>
+              <p>O assistente pode criar todas as subpastas certas dentro de /storage/emulated/0/ROMs de uma vez ou liberar a escolha manual.</p>
+            </div>
+          </li>
+          <li class="setup-step">
+            <span class="step-num" aria-hidden="true">05</span>
+            <div>
+              <h3>Defina a cor do sistema</h3>
+              <p>Visualize e aplique o Verde Neon padrão ou outras cinco paletas para o brilho de foco e botões.</p>
+            </div>
+          </li>
+          <li class="setup-step">
+            <span class="step-num" aria-hidden="true">06</span>
+            <div>
+              <h3>Conecte contas se quiser</h3>
+              <p>Entre com RetroAchievements para troféus e com SteamGridDB ou ScreenScraper para capas 1:1 e fundos 16:9.</p>
+            </div>
+          </li>
+          </ol>
+
+          <aside class="folder-terminal" aria-label="/storage/emulated/0/ROMs">
+            <p class="terminal-label">/storage/emulated/0/ROMs</p>
+            <pre><span class="hl">ROMs/
+├── switch/        (.nsp, .xci, .nsz)
+├── wiiu/          (.wua, .wux)
+├── ps2/           (.chd, .iso)
+├── gc/            (.rvz, .iso)
+├── 3ds/           (.3ds, .cci, .cia)
+├── psp/           (.iso, .cso, .chd)
+├── psx/           (.chd, .cue + .m3u)
+├── gba/           (.gba, .zip)
+└── ...24 pastas de console</span></pre>
+            <p class="terminal-footnote">+ Jogos nativos e ports do Android são detectados pelos pacotes instalados no aparelho.</p>
+          </aside>
+        </div>
+
+        <div class="pillars-strip">
+        <article class="pillar">
+          <h3>Prioridade para capas 1:1</h3>
+          <p>A busca consulta SteamGridDB, ScreenScraper.fr, Libretro Thumbnails, Steam CDN e Wikipedia. Capas 1024x1024 ou 512x512 entram primeiro; pôsteres verticais só entram se não houver arte quadrada.</p>
+        </article>
+        <article class="pillar">
+          <h3>Progresso no RetroAchievements</h3>
+          <p>Preencha usuário e Web API Key em Gerenciar &gt; Contas e Fontes para mostrar seu avatar e total de conquistas na tela inicial e no Guia rápido.</p>
+        </article>
+        <article class="pillar">
+          <h3>Multidisco limpo e APKs extras</h3>
+          <p>Havendo .cue, .m3u, .gdi, .ccd ou .chd junto de faixas .bin ou .img, os arquivos repetidos somem da grade. Forks extras entram por Gerenciar &gt; Emuladores &gt; Adicionar APK.</p>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="band band--surface" id="faq">
+      <div class="container">
+        <div class="section-header-center">
+          <p class="section-kicker">Perguntas frequentes</p>
+          <h2 class="section-title">O que você precisa saber antes de baixar</h2>
+        </div>
+
+        <div class="faq-list">
+        <details class="faq-item">
+          <summary>O IntoTheBox já vem com ROMs, BIOS ou emuladores instalados?</summary>
+          <div class="faq-body">Não. O IntoTheBox funciona apenas como frontend e organizador de biblioteca. Você instala os emuladores no Android e aponta suas pastas de jogos.</div>
+        </details>
+        <details class="faq-item">
+          <summary>Em quais aparelhos ele roda bem?</summary>
+          <div class="faq-body">Qualquer aparelho com Android 8.0 ou superior e 2 GB de RAM em modo paisagem, como portáteis dedicados (AYN Odin, Retroid Pocket), tablets e celulares com controle USB-C ou Bluetooth. Para bibliotecas grandes e consoles mais pesados, 4 GB+ de RAM e Android 10+ ajudam bastante.</div>
+        </details>
+        <details class="faq-item">
+          <summary>O código-fonte já está público?</summary>
+          <div class="faq-body">Ainda não. Enquanto o app passa por testes práticos em diferentes portáteis e ajustes de estabilidade, o repositório publica os APKs de lançamento e a documentação. O código deve abrir quando o projeto chegar à versão 2.0.</div>
+        </details>
+        <details class="faq-item">
+          <summary>Atualizar por cima apaga minhas capas ou chaves salvas?</summary>
+          <div class="faq-body">Não. Instalar o APK mais novo por cima da v1.0.0 ou v1.1.0 preserva biblioteca, capas recortadas, pastas mapeadas e chaves de API.</div>
+        </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="closing-finale">
+      <div class="container">
+        <h2>Pronto para organizar sua biblioteca no portátil?</h2>
+        <p>Baixe o APK assinado da v1.2.0 grátis, sem anúncios, e acompanhe os próximos lançamentos no GitHub.</p>
+        <div class="hero-cta-row">
+          <a class="btn-primary" href="https://github.com/Mineminutos/IntoTheBox/releases/latest" target="_blank" rel="noopener noreferrer">Baixar IntoTheBox v1.2.0 APK</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <p>IntoTheBox — Frontend Android independente · Feito com auxílio de IA e Google Antigravity</p>
+      <div class="footer-links">
+          <a href="https://github.com/Mineminutos/IntoTheBox/releases/latest" target="_blank" rel="noopener noreferrer">Releases no GitHub</a>
+          <a href="https://github.com/Mineminutos/IntoTheBox/blob/main/SUPPORTED_SYSTEMS.md" target="_blank" rel="noopener noreferrer">Sistemas suportados</a>
+          <a href="https://github.com/Mineminutos/IntoTheBox/blob/main/PRIVACY_POLICY.md" target="_blank" rel="noopener noreferrer">Privacidade</a>
+          <a href="https://github.com/Mineminutos/IntoTheBox/issues" target="_blank" rel="noopener noreferrer">Reportar bug</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/vendor/gsap.min.js" defer></script>
+  <script src="../assets/vendor/ScrollTrigger.min.js" defer></script>
+  <script src="../assets/vendor/lenis.min.js" defer></script>
+  <script src="../assets/app.js" defer></script>
+</body>
+</html>

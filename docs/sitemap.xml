@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://mineminutos.github.io/IntoTheBox/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mineminutos.github.io/IntoTheBox/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mineminutos.github.io/IntoTheBox/pt-br/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://mineminutos.github.io/IntoTheBox/es/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mineminutos.github.io/IntoTheBox/" />
+  </url>
+  <url>
+    <loc>https://mineminutos.github.io/IntoTheBox/pt-br/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mineminutos.github.io/IntoTheBox/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mineminutos.github.io/IntoTheBox/pt-br/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://mineminutos.github.io/IntoTheBox/es/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mineminutos.github.io/IntoTheBox/" />
+  </url>
+  <url>
+    <loc>https://mineminutos.github.io/IntoTheBox/es/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mineminutos.github.io/IntoTheBox/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mineminutos.github.io/IntoTheBox/pt-br/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://mineminutos.github.io/IntoTheBox/es/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mineminutos.github.io/IntoTheBox/" />
+  </url>
+</urlset>
