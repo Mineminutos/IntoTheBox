@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>IntoTheBox — Frontend Android para Emuladores y Juegos Nativos</title>
-  <meta name="description" content="IntoTheBox reúne emuladores y juegos Android en una interfaz horizontal diseñada para mando y pantalla táctil. Carátulas 1:1, RetroAchievements y 24 consolas sin anuncios." />
+  <meta name="description" content="IntoTheBox reúne emuladores de consola, lanzadores de PC y juegos Android en una interfaz horizontal. Ficha de juego, 29 plataformas, RetroAchievements y retorno directo sin anuncios." />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
   <meta name="theme-color" content="#080A0C" />
   <link rel="canonical" href="https://mineminutos.github.io/IntoTheBox/es/" />
@@ -17,7 +17,7 @@
   <meta property="og:site_name" content="IntoTheBox" />
   <meta property="og:locale" content="es_ES" />
   <meta property="og:title" content="IntoTheBox — Frontend Android para Emuladores y Juegos Nativos" />
-  <meta property="og:description" content="IntoTheBox reúne emuladores y juegos Android en una interfaz horizontal diseñada para mando y pantalla táctil. Carátulas 1:1, RetroAchievements y 24 consolas sin anuncios." />
+  <meta property="og:description" content="IntoTheBox reúne emuladores de consola, lanzadores de PC y juegos Android en una interfaz horizontal. Ficha de juego, 29 plataformas, RetroAchievements y retorno directo sin anuncios." />
   <meta property="og:url" content="https://mineminutos.github.io/IntoTheBox/es/" />
   <meta property="og:image" content="https://mineminutos.github.io/IntoTheBox/assets/og-card.png" />
   <meta property="og:image:width" content="1200" />
@@ -25,7 +25,7 @@
 
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="IntoTheBox — Frontend Android para Emuladores y Juegos Nativos" />
-  <meta name="twitter:description" content="IntoTheBox reúne emuladores y juegos Android en una interfaz horizontal diseñada para mando y pantalla táctil. Carátulas 1:1, RetroAchievements y 24 consolas sin anuncios." />
+  <meta name="twitter:description" content="IntoTheBox reúne emuladores de consola, lanzadores de PC y juegos Android en una interfaz horizontal. Ficha de juego, 29 plataformas, RetroAchievements y retorno directo sin anuncios." />
   <meta name="twitter:image" content="https://mineminutos.github.io/IntoTheBox/assets/og-card.png" />
 
   <link rel="icon" type="image/png" sizes="64x64" href="../assets/favicon-64.png" />
@@ -47,8 +47,8 @@
       "name": "IntoTheBox",
       "applicationCategory": "GameApplication",
       "operatingSystem": "Android 8.0+",
-      "softwareVersion": "1.2.0",
-      "description": "IntoTheBox reúne emuladores y juegos Android en una interfaz horizontal diseñada para mando y pantalla táctil. Carátulas 1:1, RetroAchievements y 24 consolas sin anuncios.",
+      "softwareVersion": "1.3.0",
+      "description": "IntoTheBox reúne emuladores de consola, lanzadores de PC y juegos Android en una interfaz horizontal. Ficha de juego, 29 plataformas, RetroAchievements y retorno directo sin anuncios.",
       "url": "https://mineminutos.github.io/IntoTheBox/es/",
       "downloadUrl": "https://github.com/Mineminutos/IntoTheBox/releases/latest",
       "image": "https://mineminutos.github.io/IntoTheBox/assets/og-card.png",
@@ -56,7 +56,8 @@
         "https://mineminutos.github.io/IntoTheBox/assets/screens/preview-home-en.jpg",
         "https://mineminutos.github.io/IntoTheBox/assets/screens/preview-library-en.jpg",
         "https://mineminutos.github.io/IntoTheBox/assets/screens/preview-guide-en.jpg",
-        "https://mineminutos.github.io/IntoTheBox/assets/screens/preview-artwork-crop-en.jpg"
+        "https://mineminutos.github.io/IntoTheBox/assets/screens/preview-artwork-crop-en.jpg",
+        "https://mineminutos.github.io/IntoTheBox/assets/screens/preview-game-hub.jpg"
       ],
       "inLanguage": [
         "en",
@@ -87,26 +88,26 @@
         },
         {
           "@type": "Question",
-          "name": "¿Qué dispositivos Android son compatibles?",
+          "name": "¿Qué dispositivos y proporciones de pantalla son compatibles?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Cualquier dispositivo con Android 8.0+ (API 26) y 2 GB de RAM en orientación horizontal funciona, incluidas consolas portátiles (AYN Odin, Retroid Pocket), tabletas y móviles con mando. Se recomiendan Android 10+ y 4 GB+ de RAM para bibliotecas extensas."
+            "text": "Cualquier Android 8.0+ con 2 GB de RAM en horizontal funciona, incluidas consolas 16:9 y 4:3 (AYN Odin, Retroid Pocket), tabletas y móviles con mando. Se recomiendan Android 10+ y 4 GB+ de RAM para bibliotecas pesadas."
           }
         },
         {
           "@type": "Question",
-          "name": "¿El código fuente es público?",
+          "name": "¿Cómo funciona el retorno directo a IntoTheBox al salir?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Todavía no. Mientras probamos estabilidad y compatibilidad en distintos dispositivos, este repositorio ofrece los APK oficiales y la documentación. Está previsto abrir el código cuando el proyecto alcance la versión 2.0."
+            "text": "Activado en Gestionar > Perfil, Tema y Lanzador, envía --pause-menu-exit a PPSSPP con tarea limpia e inicia directamente la actividad de emulación en Switch, 3DS, Dolphin, NetherSX2, melonDS y DraStic para regresar sin pasar por menús."
           }
         },
         {
           "@type": "Question",
-          "name": "¿Al actualizar se borran mis carátulas o claves API?",
+          "name": "¿El código fuente es público y al actualizar pierdo mis datos?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. Instalar el APK más reciente encima de v1.0.0 o v1.1.0 conserva toda tu base de datos, portadas, carpetas y credenciales."
+            "text": "El código permanecerá cerrado hasta la versión 2.0 mientras probamos hardware real. Actualizar a v1.3.0 encima de v1.1.0 o v1.2.0 conserva tu base de datos, carátulas, tiempo jugado y claves API."
           }
         }
       ]
@@ -162,12 +163,12 @@
         <div class="hero-head">
           <p class="hero-eyebrow"><span class="hero-dot" aria-hidden="true"></span><span>Android 8.0+ · Interfaz Horizontal</span></p>
           <h1>IntoTheBox: tus emuladores y juegos en Android</h1>
-          <p class="hero-sub">Reúne ROMs y juegos nativos de Android en un lanzador horizontal pensado para mandos y doble toque.</p>
+          <p class="hero-sub">Reúne ROMs, lanzadores de PC y juegos de Android en un frontend horizontal para mando, pantallas 4:3 y portátiles.</p>
           <div class="hero-cta-row">
-            <a class="btn-primary" href="https://github.com/Mineminutos/IntoTheBox/releases/latest" target="_blank" rel="noopener noreferrer">Descargar último APK (v1.2.0)</a>
+            <a class="btn-primary" href="https://github.com/Mineminutos/IntoTheBox/releases/latest" target="_blank" rel="noopener noreferrer">Descargar último APK (v1.3.0)</a>
             <a class="btn-quiet" href="https://github.com/Mineminutos/IntoTheBox" target="_blank" rel="noopener noreferrer">Ver lanzamientos en GitHub</a>
           </div>
-          <p class="hero-specs"><span class="spec-item">24 consolas + Android nativo</span><span class="spec-sep" aria-hidden="true">·</span><span class="spec-item">Carátulas 1:1</span><span class="spec-sep" aria-hidden="true">·</span><span class="spec-item">RetroAchievements</span></p>
+          <p class="hero-specs"><span class="spec-item">29 plataformas (Consola, PC y Android)</span><span class="spec-sep" aria-hidden="true">·</span><span class="spec-item">Carátulas 1:1</span><span class="spec-sep" aria-hidden="true">·</span><span class="spec-item">RetroAchievements</span></p>
         </div>
 
         <div class="console-stage-wrap" id="hero-bezel">
@@ -189,33 +190,35 @@
         <div class="section-header-inline">
           <div>
             <p class="section-kicker">Vista del lanzador</p>
-            <h2 class="section-title">Cuatro pantallas clave con un foco claro en todo momento</h2>
-            <p class="section-lead">Recorre las vistas reales diseñadas para portátiles Android, tabletas y móviles con mando acoplado.</p>
+            <h2 class="section-title">Cinco pantallas clave con foco claro en todo momento</h2>
+            <p class="section-lead">Explora la nueva Ficha de Juego y las vistas reales diseñadas para portátiles Android, pantallas 4:3 y tabletas.</p>
           </div>
         </div>
 
-        <div class="screen-tabs" role="tablist" aria-label="Cuatro pantallas clave con un foco claro en todo momento">
+        <div class="screen-tabs" role="tablist" aria-label="Cinco pantallas clave con foco claro en todo momento">
           <span class="tab-indicator" aria-hidden="true"></span>
           <button type="button" class="screen-tab" role="tab" aria-selected="false" data-title="Panel de inicio y telemetría en vivo" data-desc="Muestra tus títulos recientes con fondo 16:9 por juego, logros de RetroAchievements y bloques inferiores con FPS en tiempo real, Hz de pantalla, uso de RAM y temperatura.">01 Inicio</button>
-          <button type="button" class="screen-tab" role="tab" aria-selected="true" data-title="Biblioteca completa con carátulas 1:1" data-desc="Cuadrícula ajustable de 4, 5 o 6 columnas con barra lateral de consolas activas, favoritos, filtro sin carátula, búsqueda rápida e indicador circular de almacenamiento.">02 Biblioteca</button>
+          <button type="button" class="screen-tab" role="tab" aria-selected="false" data-title="Biblioteca completa con carátulas 1:1" data-desc="Cuadrícula ajustable de 4, 5 o 6 columnas con barra lateral de consolas activas, favoritos, filtro sin carátula, búsqueda rápida e indicador circular de almacenamiento.">02 Biblioteca</button>
           <button type="button" class="screen-tab" role="tab" aria-selected="false" data-title="Guía flotante sobre cualquier vista" data-desc="Pulsa el botón Guía para cambiar entre juegos recientes, revisar los emuladores detectados en el dispositivo o cambiar el color de acento al instante.">03 Guía rápida</button>
           <button type="button" class="screen-tab" role="tab" aria-selected="false" data-title="Búsqueda web y recorte libre sin pre-corte" data-desc="Filtra resultados de SteamGridDB, ScreenScraper, Libretro Thumbnails y Wikipedia por tamaño o importa imágenes locales con zoom y encuadre antes de guardar 600x600 o 1920x1080.">04 Editor de arte</button>
+          <button type="button" class="screen-tab" role="tab" aria-selected="true" data-title="Ficha de juego, sinopsis y logros por título" data-desc="Al elegir un juego en la Biblioteca se abre una vista propia con caja física de CD, tiempo de juego, logros recientes de RetroAchievements, clasificación por edades, capturas locales y barra inferior con retorno directo al salir del emulador.">05 Ficha de juego</button>
         </div>
 
         <div class="inspector-grid">
           <div class="inspector-frame">
             <div class="console-screen" id="walkthrough-screen">
               <img src="../assets/screens/preview-home-en.jpg" width="1600" height="720" loading="eager" decoding="async" alt="Pantalla de inicio de IntoTheBox con carátulas recientes y mosaicos de FPS, RAM, temperatura y mando." />
-                <img src="../assets/screens/preview-library-en.jpg" width="1600" height="720" loading="eager" decoding="async" alt="Biblioteca de IntoTheBox con carátulas cuadradas 1:1, filtro por plataforma y medidor de espacio libre." class="is-active" />
+                <img src="../assets/screens/preview-library-en.jpg" width="1600" height="720" loading="eager" decoding="async" alt="Biblioteca de IntoTheBox con carátulas cuadradas 1:1, filtro por plataforma y medidor de espacio libre." />
                 <img src="../assets/screens/preview-guide-en.jpg" width="1600" height="720" loading="eager" decoding="async" alt="Panel lateral Guía rápida abierto sobre el fondo de la pantalla principal." />
                 <img src="../assets/screens/preview-artwork-crop-en.jpg" width="1600" height="720" loading="eager" decoding="async" alt="Editor manual de carátulas en IntoTheBox encuadrando una portada 600x600 con control de zoom." />
+                <img src="../assets/screens/preview-game-hub.jpg" width="1600" height="900" loading="eager" decoding="async" alt="Ficha de juego de IntoTheBox con caja física de PS2, logros recientes de RetroAchievements, sinopsis y clasificación por edades." class="is-active fit-contain" />
             </div>
           </div>
 
           <div class="inspector-panel" aria-live="polite">
-            <span class="walkthrough-counter" id="wt-counter">02 / 04</span>
-            <h3 id="wt-title">Biblioteca completa con carátulas 1:1</h3>
-            <p id="wt-desc">Cuadrícula ajustable de 4, 5 o 6 columnas con barra lateral de consolas activas, favoritos, filtro sin carátula, búsqueda rápida e indicador circular de almacenamiento.</p>
+            <span class="walkthrough-counter" id="wt-counter">05 / 05</span>
+            <h3 id="wt-title">Ficha de juego, sinopsis y logros por título</h3>
+            <p id="wt-desc">Al elegir un juego en la Biblioteca se abre una vista propia con caja física de CD, tiempo de juego, logros recientes de RetroAchievements, clasificación por edades, capturas locales y barra inferior con retorno directo al salir del emulador.</p>
             <div class="bumper-row">
               <button type="button" id="wt-prev" class="bumper-btn">LB · Anterior</button>
               <button type="button" id="wt-next" class="bumper-btn">RB · Siguiente</button>
@@ -229,9 +232,9 @@
       <div class="container">
         <div class="section-header-inline">
           <div>
-            <p class="section-kicker">Mando y pantalla táctil</p>
-            <h2 class="section-title">Pensado para cruceta y analógico, seguro en pantalla táctil</h2>
-            <p class="section-lead">Navega cada menú con el mando y desliza por bibliotecas grandes sin abrir juegos por accidente.</p>
+            <p class="section-kicker">Mando y retorno directo</p>
+            <h2 class="section-title">Pensado para cruceta y analógico, con vuelta directa</h2>
+            <p class="section-lead">Navega cada vista con el mando, abre la ficha desde Biblioteca sin toques accidentales y regresa directamente a IntoTheBox al cerrar el emulador.</p>
           </div>
         </div>
 
@@ -239,11 +242,11 @@
           <ul class="bindings-list">
           <li>
             <span class="key-badge">D-Pad / Stick</span>
-            <span class="binding-desc">Mueve el brillo de foco entre carátulas, barra y paneles</span>
+            <span class="binding-desc">Mueve el brillo de foco entre carátulas, tarjetas y paneles</span>
           </li>
           <li>
             <span class="key-badge">A / Confirmar</span>
-            <span class="binding-desc">Inicia el juego enfocado o aplica la acción actual</span>
+            <span class="binding-desc">Abre la ficha del juego en Biblioteca o inicia el emulador</span>
           </li>
           <li>
             <span class="key-badge">Menu / Start</span>
@@ -259,7 +262,7 @@
           </li>
           <li>
             <span class="key-badge">Y</span>
-            <span class="binding-desc">Salta al buscador de biblioteca al instante</span>
+            <span class="binding-desc">Salta al buscador o actualiza metadatos en la ficha</span>
           </li>
           <li>
             <span class="key-badge">LB / RB</span>
@@ -273,8 +276,8 @@
 
           <div class="touch-note">
             <div class="touch-copy">
-              <h3>Apertura táctil en dos toques</h3>
-              <p>El primer toque selecciona la ficha y carga el fondo 16:9. El segundo toque abre el emulador, y mantener pulsado muestra las opciones del juego. Así desplazarse por la lista nunca dispara lanzamientos accidentales.</p>
+              <h3>Ficha en Biblioteca y regreso al salir</h3>
+              <p>Tocar un juego en la Biblioteca abre su ficha completa con sinopsis, clasificación, horas jugadas y barra de acciones. Con el retorno directo activo en Ajustes, los emuladores compatibles arrancan directo en el juego y vuelven a IntoTheBox a pantalla completa al salir.</p>
             </div>
 
             <div class="theme-studio">
@@ -329,30 +332,30 @@
         <div class="section-header-inline">
           <div>
             <p class="section-kicker">Plataformas y perfiles</p>
-            <h2 class="section-title">24 sistemas de consola + juegos nativos Android</h2>
-            <p class="section-lead">El escáner reconoce tus subcarpetas dentro de ROMs y configura perfiles de lanzamiento para emuladores standalone, núcleos de RetroArch o cualquier APK añadido manualmente.</p>
+            <h2 class="section-title">28 sistemas de consola y PC + Android nativo</h2>
+            <p class="section-lead">El escáner reconoce carpetas con espacios (como Nintendo Switch), lee accesos directos de PC (GameHub, Winlator, GameNative) e incluye PS3, Xbox 360, Xbox Original y ArmSX2.</p>
           </div>
         </div>
 
         <div class="systems-toolbar">
           <div class="filter-pills" role="group" aria-label="Plataformas y perfiles">
             <span class="filter-indicator" aria-hidden="true"></span>
-          <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">Todos (25)</button>
-          <button type="button" class="filter-btn" data-filter="modern" aria-pressed="false">3D y Sobremesa</button>
+          <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">Todos (29)</button>
+          <button type="button" class="filter-btn" data-filter="modern" aria-pressed="false">PC y 3D</button>
           <button type="button" class="filter-btn" data-filter="handheld" aria-pressed="false">Portátiles</button>
           <button type="button" class="filter-btn" data-filter="retro" aria-pressed="false">8 y 16 bits</button>
           <button type="button" class="filter-btn" data-filter="arcade-android" aria-pressed="false">Arcade y Android</button>
           </div>
           <div class="search-box">
             <label class="sr-only" for="systems-search">Buscar sistemas compatibles</label>
-            <input id="systems-search" class="search-input" type="search" placeholder="Buscar consola, extensión (.nsp, .chd) o emulador (NetherSX2, Eden)..." autocomplete="off" />
+            <input id="systems-search" class="search-input" type="search" placeholder="Buscar plataforma, extensión (.nsp, .xex, .customgame) o emulador (GameHub, hakuX, Xendroid)..." autocomplete="off" />
             <button type="button" id="search-clear-btn" class="search-clear-btn" aria-label="Borrar búsqueda" hidden>×</button>
           </div>
         </div>
 
         <div class="systems-count-row">
           <span>Mostrando</span>
-          <strong id="systems-visible-count">10 / 25</strong>
+          <strong id="systems-visible-count">10 / 29</strong>
           <span>plataformas</span>
         </div>
 
@@ -367,11 +370,35 @@
               </tr>
             </thead>
             <tbody id="systems-tbody">
+      <tr data-cat="modern" data-search="pc / windows pc windows, win, winlator, gamehub, steam, pcwindows, gamenative .desktop .lnk .gamehub .steam .gamenative .winlator .customgame .exe .bat gamehub / lite, winlator (cmod/frost/bionic/glibc), gamenative, micewine, horizon emu">
+        <td class="sys-name">PC / Windows</td>
+        <td class="sys-folder"><code>pc</code></td>
+        <td class="sys-ext">.desktop .lnk .gamehub .steam .gamenative .winlator .customgame .exe .bat</td>
+        <td class="sys-emu">GameHub / Lite, Winlator (Cmod/Frost/Bionic/Glibc), GameNative, MiceWine, Horizon Emu</td>
+      </tr>
       <tr data-cat="modern" data-search="nintendo switch switch nsw, nintendo_switch, nintendoswitch .nsp .xci .nca .nro .nso .nsz .xcz eden, citron, sudachi, yuzu / ea, suyu, uzuy / nyushu, skyline / strato">
         <td class="sys-name">Nintendo Switch</td>
         <td class="sys-folder"><code>switch</code></td>
         <td class="sys-ext">.nsp .xci .nca .nro .nso .nsz .xcz</td>
         <td class="sys-emu">Eden, Citron, Sudachi, Yuzu / EA, Suyu, Uzuy / Nyushu, Skyline / Strato</td>
+      </tr>
+      <tr data-cat="modern" data-search="playstation 3 ps3 playstation3, playstation_3, rpcs3, rpcsx, aps3e .iso .pkg .ps3 .m3u (+ ps3_game/usrdir/eboot.bin) aps3e / premium, rpcsx / rpcs3">
+        <td class="sys-name">PlayStation 3</td>
+        <td class="sys-folder"><code>ps3</code></td>
+        <td class="sys-ext">.iso .pkg .ps3 .m3u (+ PS3_GAME/USRDIR/EBOOT.BIN)</td>
+        <td class="sys-emu">aPS3e / Premium, RPCSX / RPCS3</td>
+      </tr>
+      <tr data-cat="modern" data-search="xbox 360 xbox360 x360, xbox_360, 360, ax360e, xenia, xendroid .iso .xex .zar .god .xbla .m3u (+ default.xex) xendroid / xendroid+, ax360e / free, xenia">
+        <td class="sys-name">Xbox 360</td>
+        <td class="sys-folder"><code>xbox360</code></td>
+        <td class="sys-ext">.iso .xex .zar .god .xbla .m3u (+ default.xex)</td>
+        <td class="sys-emu">Xendroid / Xendroid+, aX360e / Free, Xenia</td>
+      </tr>
+      <tr data-cat="modern" data-search="xbox (original) xbox ogxbox, xbox_original, xboxoriginal, hakux, xemu .iso .xiso .cso .cci .m3u hakux">
+        <td class="sys-name">Xbox (Original)</td>
+        <td class="sys-folder"><code>xbox</code></td>
+        <td class="sys-ext">.iso .xiso .cso .cci .m3u</td>
+        <td class="sys-emu">hakuX</td>
       </tr>
       <tr data-cat="modern" data-search="nintendo wii u wiiu wii_u .wua .wux .wud .rpx .wuhb cemu">
         <td class="sys-name">Nintendo Wii U</td>
@@ -379,11 +406,11 @@
         <td class="sys-ext">.wua .wux .wud .rpx .wuhb</td>
         <td class="sys-emu">Cemu</td>
       </tr>
-      <tr data-cat="modern" data-search="playstation 2 ps2 playstation2, playstation_2 .iso .chd .cso .bin .gz .isz nethersx2 / aethersx2, play!">
+      <tr data-cat="modern" data-search="playstation 2 ps2 playstation2, playstation_2 .iso .chd .cso .bin .gz .isz nethersx2 / aethersx2, armsx2, play!">
         <td class="sys-name">PlayStation 2</td>
         <td class="sys-folder"><code>ps2</code></td>
         <td class="sys-ext">.iso .chd .cso .bin .gz .isz</td>
-        <td class="sys-emu">NetherSX2 / AetherSX2, Play!</td>
+        <td class="sys-emu">NetherSX2 / AetherSX2, ArmSX2, Play!</td>
       </tr>
       <tr data-cat="modern" data-search="gamecube gc gamecube, ngc .iso .rvz .gcz .ciso .wia .dol .elf .m3u dolphin, dolphin mmjr / mmjr2, retroarch (dolphin)">
         <td class="sys-name">GameCube</td>
@@ -409,7 +436,7 @@
         <td class="sys-ext">.z64 .n64 .v64 .ndd .zip .7z</td>
         <td class="sys-emu">M64Plus FZ / Pro, Lemuroid, RetroArch (mupen64plus_next_gles3)</td>
       </tr>
-      <tr data-cat="modern" data-search="dreamcast dreamcast dc .chd .cdi .gdi .cue .m3u .zip redream, flycast, retroarch (flycast)">
+      <tr data-cat="modern" data-search="dreamcast dreamcast dc, naomi, naomi2, naomigd .chd .cdi .gdi .cue .m3u .zip redream, flycast, retroarch (flycast)">
         <td class="sys-name">Dreamcast</td>
         <td class="sys-folder"><code>dreamcast</code></td>
         <td class="sys-ext">.chd .cdi .gdi .cue .m3u .zip</td>
@@ -505,7 +532,7 @@
         <td class="sys-ext">.a26 .bin .zip .7z</td>
         <td class="sys-emu">2600.emu, Lemuroid, RetroArch (stella)</td>
       </tr>
-      <tr data-cat="arcade-android" data-search="arcade / fba / mame arcade fbneo, fba, mame, neogeo .zip .7z .chd mame4droid, lemuroid, retroarch (fbneo, mame2003_plus)">
+      <tr data-cat="arcade-android" data-search="arcade / fba / mame arcade fbneo, fba, mame, neogeo, neogeocd, neogeocdjp .zip .7z .chd mame4droid, lemuroid, retroarch (fbneo, mame2003_plus)">
         <td class="sys-name">Arcade / FBA / MAME</td>
         <td class="sys-folder"><code>arcade</code></td>
         <td class="sys-ext">.zip .7z .chd</td>
@@ -526,7 +553,7 @@
         </div>
 
         <div class="systems-expand-wrap" id="systems-expand-wrap">
-          <button type="button" id="systems-expand-btn" class="btn-quiet" data-expand-label="Ver las 25 plataformas ↓" data-collapse-label="Contraer lista ↑">Ver las 25 plataformas ↓</button>
+          <button type="button" id="systems-expand-btn" class="btn-quiet" data-expand-label="Ver las 29 plataformas ↓" data-collapse-label="Contraer lista ↑">Ver las 29 plataformas ↓</button>
         </div>
       </div>
     </section>
@@ -561,7 +588,7 @@
             <span class="step-num" aria-hidden="true">03</span>
             <div>
               <h3>Selecciona tus plataformas</h3>
-              <p>Marca las consolas que quieres ver incluso antes de instalar sus APK; ajusta todo después en Gestionar.</p>
+              <p>Marca las consolas o sistemas de PC que quieres ver incluso antes de instalar sus APK.</p>
             </div>
           </li>
           <li class="setup-step">
@@ -590,31 +617,31 @@
           <aside class="folder-terminal" aria-label="/storage/emulated/0/ROMs">
             <p class="terminal-label">/storage/emulated/0/ROMs</p>
             <pre><span class="hl">ROMs/
+├── pc/            (.desktop, .gamehub, .gamenative, .customgame)
 ├── switch/        (.nsp, .xci, .nsz)
-├── wiiu/          (.wua, .wux)
+├── ps3/           (.iso, .pkg, .ps3, PS3_GAME/)
+├── xbox360/       (.iso, .xex, .god, default.xex)
+├── xbox/          (.iso, .xiso, .cso, .cci)
 ├── ps2/           (.chd, .iso)
-├── gc/            (.rvz, .iso)
-├── 3ds/           (.3ds, .cci, .cia)
 ├── psp/           (.iso, .cso, .chd)
-├── psx/           (.chd, .cue + .m3u)
 ├── gba/           (.gba, .zip)
-└── ...24 carpetas de consola</span></pre>
+└── ...28 carpetas de consola y PC</span></pre>
             <p class="terminal-footnote">+ Juegos nativos y ports Android detectados directamente por nombre de paquete.</p>
           </aside>
         </div>
 
         <div class="pillars-strip">
         <article class="pillar">
-          <h3>Prioridad para carátulas 1:1</h3>
-          <p>El buscador consulta SteamGridDB, ScreenScraper.fr, Libretro Thumbnails, Steam CDN y Wikipedia, eligiendo primero portadas de 1024x1024 o 512x512 antes de recurrir a pósteres.</p>
+          <h3>Carátulas 1:1 y sinopsis automáticas</h3>
+          <p>El buscador consulta SteamGridDB, ScreenScraper.fr, Libretro Thumbnails, Steam Store CDN y Wikipedia, eligiendo portadas 1024x1024 o 512x512 y obteniendo sinopsis y clasificación por edades.</p>
         </article>
         <article class="pillar">
-          <h3>Trofeos de RetroAchievements</h3>
-          <p>Introduce tu usuario y Web API Key en Gestionar &gt; Cuentas y Fuentes para ver tu avatar y trofeos en la pantalla principal y la Guía rápida.</p>
+          <h3>Logros recientes en cada juego</h3>
+          <p>Introduce tu usuario y Web API Key en Gestionar &gt; Cuentas y Fuentes para ver tus trofeos globales y los 5 logros recientes dentro de la ficha.</p>
         </article>
         <article class="pillar">
-          <h3>Multidisco limpio y APK externos</h3>
-          <p>Cuando existen archivos .cue, .m3u, .gdi, .ccd o .chd junto a pistas .bin o .img, los archivos duplicados quedan ocultos. Registra cualquier fork desde Gestionar &gt; Emuladores &gt; Añadir APK.</p>
+          <h3>Multidisco limpio, PC y APK propios</h3>
+          <p>Las pistas .bin redundantes se ocultan junto a .cue/.chd, los instaladores de PC se omiten y cualquier fork externo se registra en Gestionar &gt; Emuladores &gt; Añadir APK.</p>
         </article>
         </div>
       </div>
@@ -633,16 +660,16 @@
           <div class="faq-body">No. IntoTheBox es únicamente un lanzador y organizador independiente. Debes instalar cada emulador por separado en Android y añadir tus propios juegos.</div>
         </details>
         <details class="faq-item">
-          <summary>¿Qué dispositivos Android son compatibles?</summary>
-          <div class="faq-body">Cualquier dispositivo con Android 8.0+ (API 26) y 2 GB de RAM en orientación horizontal funciona, incluidas consolas portátiles (AYN Odin, Retroid Pocket), tabletas y móviles con mando. Se recomiendan Android 10+ y 4 GB+ de RAM para bibliotecas extensas.</div>
+          <summary>¿Qué dispositivos y proporciones de pantalla son compatibles?</summary>
+          <div class="faq-body">Cualquier Android 8.0+ con 2 GB de RAM en horizontal funciona, incluidas consolas 16:9 y 4:3 (AYN Odin, Retroid Pocket), tabletas y móviles con mando. Se recomiendan Android 10+ y 4 GB+ de RAM para bibliotecas pesadas.</div>
         </details>
         <details class="faq-item">
-          <summary>¿El código fuente es público?</summary>
-          <div class="faq-body">Todavía no. Mientras probamos estabilidad y compatibilidad en distintos dispositivos, este repositorio ofrece los APK oficiales y la documentación. Está previsto abrir el código cuando el proyecto alcance la versión 2.0.</div>
+          <summary>¿Cómo funciona el retorno directo a IntoTheBox al salir?</summary>
+          <div class="faq-body">Activado en Gestionar &gt; Perfil, Tema y Lanzador, envía --pause-menu-exit a PPSSPP con tarea limpia e inicia directamente la actividad de emulación en Switch, 3DS, Dolphin, NetherSX2, melonDS y DraStic para regresar sin pasar por menús.</div>
         </details>
         <details class="faq-item">
-          <summary>¿Al actualizar se borran mis carátulas o claves API?</summary>
-          <div class="faq-body">No. Instalar el APK más reciente encima de v1.0.0 o v1.1.0 conserva toda tu base de datos, portadas, carpetas y credenciales.</div>
+          <summary>¿El código fuente es público y al actualizar pierdo mis datos?</summary>
+          <div class="faq-body">El código permanecerá cerrado hasta la versión 2.0 mientras probamos hardware real. Actualizar a v1.3.0 encima de v1.1.0 o v1.2.0 conserva tu base de datos, carátulas, tiempo jugado y claves API.</div>
         </details>
         </div>
       </div>
@@ -651,9 +678,9 @@
     <section class="closing-finale">
       <div class="container">
         <h2>¿Listo para ordenar tus juegos en Android?</h2>
-        <p>Descarga el APK firmado de IntoTheBox v1.2.0 gratis y sin anuncios desde GitHub Releases.</p>
+        <p>Descarga el APK firmado de IntoTheBox v1.3.0 gratis y sin anuncios desde GitHub Releases.</p>
         <div class="hero-cta-row">
-          <a class="btn-primary" href="https://github.com/Mineminutos/IntoTheBox/releases/latest" target="_blank" rel="noopener noreferrer">Descargar IntoTheBox v1.2.0 APK</a>
+          <a class="btn-primary" href="https://github.com/Mineminutos/IntoTheBox/releases/latest" target="_blank" rel="noopener noreferrer">Descargar IntoTheBox v1.3.0 APK</a>
         </div>
       </div>
     </section>

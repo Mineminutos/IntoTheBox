@@ -46,7 +46,7 @@
   var captionCounter = document.getElementById("wt-counter");
   var prevBtn = document.getElementById("wt-prev");
   var nextBtn = document.getElementById("wt-next");
-  var currentScreenIdx = 1;
+  var currentScreenIdx = 4;
 
   function setScreen(index, scrollTabIntoView, animate) {
     if (!tabButtons.length) return;
@@ -240,7 +240,7 @@
     if (activeFilter) moveIndicator(filterWrap, activeFilter, filterIndicator, false);
   }
 
-  setScreen(1, false, false);
+  setScreen(4, false, false);
   applySystemFilter();
   window.addEventListener("resize", syncIndicators);
   if (document.fonts && document.fonts.ready) {
@@ -330,9 +330,10 @@
               scrub: 0.35,
               onUpdate: function (self) {
                 if (userLockedTab || self.progress <= 0.02) return;
-                var idx = 1;
-                if (self.progress >= 0.66) idx = 3;
-                else if (self.progress >= 0.33) idx = 2;
+                var idx = 4;
+                if (self.progress >= 0.72) idx = 3;
+                else if (self.progress >= 0.48) idx = 2;
+                else if (self.progress >= 0.24) idx = 1;
                 if (idx !== currentScreenIdx) {
                   setScreen(idx, false, true);
                 }

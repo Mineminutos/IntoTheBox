@@ -1,14 +1,14 @@
 <div align="center">
   <img src="assets/intothebox-logo.png" width="96" alt="IntoTheBox Logo" />
   <h1>IntoTheBox</h1>
-  <p>A landscape Android frontend for emulators and native games, built for both gamepad and touchscreen.</p>
+  <p>A landscape Android frontend for emulators, PC launchers, and native games, built for both gamepad and touchscreen.</p>
   <p><strong>English</strong> · <a href="README.pt-BR.md">Português (BR)</a> · <a href="https://mineminutos.github.io/IntoTheBox/">Official Website</a></p>
   <p>
     <a href="https://github.com/Mineminutos/IntoTheBox/releases/latest">
-      <img src="https://img.shields.io/badge/Download-Latest%20APK-26EC46?style=for-the-badge&logo=android&logoColor=white" alt="Download Latest APK" />
+      <img src="https://img.shields.io/badge/Download-Latest%20APK%20v1.3.0-26EC46?style=for-the-badge&logo=android&logoColor=white" alt="Download Latest APK v1.3.0" />
     </a>
   </p>
-  <p><sub>Android 8.0+ · Landscape UI · English, Português (BR) & Español · Free, no ads</sub></p>
+  <p><sub>Android 8.0+ · Landscape UI · English, Português (BR) & Español · 29 Platforms · Free, no ads</sub></p>
 </div>
 
 ---
@@ -28,11 +28,17 @@
   </tr>
   <tr>
     <td align="center" width="50%">
+      <img src="assets/preview-game-hub.png" alt="IntoTheBox Game Hub Screen" /><br />
+      <sub><strong>Game Hub</strong> — Retail CD box cover, playtime & RetroAchievements progress, synopsis, age rating badge, and quick action dock</sub>
+    </td>
+    <td align="center" width="50%">
       <img src="assets/preview-guide-en.png" alt="IntoTheBox Floating Quick Guide" /><br />
       <sub><strong>Quick guide</strong> — Recent games, detected emulators, live telemetry, and accent color switcher</sub>
     </td>
-    <td align="center" width="50%">
-      <img src="assets/preview-artwork-crop-en.png" alt="IntoTheBox Interactive Artwork Cropper" /><br />
+  </tr>
+  <tr>
+    <td align="center" colspan="2">
+      <img src="assets/preview-artwork-crop-en.png" alt="IntoTheBox Interactive Artwork Cropper" width="60%" /><br />
       <sub><strong>Manual artwork & cropper</strong> — Web search with size filters and uncropped pan & zoom framing</sub>
     </td>
   </tr>
@@ -42,14 +48,14 @@
 
 ## Features
 
-IntoTheBox brings emulator ROMs and native Android games together in a landscape interface built for handhelds, phones with clip-on controllers, and tablets. On a controller, navigate via D-Pad or left analog stick, launch with `A`, open game options with `Menu / Start`, pick an emulator for the selected title with `View / Select`, favorite with `X`, search with `Y`, switch library tabs with `LB / RB`, and toggle the overlay with `Guide`. On touchscreen, the first tap focuses the tile and previews its `16:9` hero backdrop, the second tap launches it, and long-pressing opens the game menu so scrolling never triggers accidental launches.
+IntoTheBox brings console ROMs, Windows/PC launchers, and native Android games together in a landscape interface built for handhelds, phones with clip-on controllers, and tablets. On a controller, navigate via D-Pad or left analog stick, open a game's Hub or launch directly with `A`, open options with `Menu / Start`, pick an emulator for the selected title with `View / Select`, favorite with `X`, search with `Y`, switch library tabs with `LB / RB`, and toggle the overlay with `Guide`. On touchscreen, tapping a tile opens its **Game Hub** cleanly without accidental launches, or long-pressing opens quick options.
 
-Folder scanning covers 24 console platforms, from 8-bit and 16-bit systems (Game Boy, GBC, GBA, NES, SNES, Mega Drive, Master System, Game Gear, PC Engine, Atari 2600, Arcade) up to PS1, N64, Saturn, Dreamcast, NDS, PSP, PS2, GameCube, Wii, Wii U, 3DS, PS Vita, and Nintendo Switch. Launch profiles for common standalone emulators and RetroArch cores are built in alongside custom APK support (see [Supported Systems & Emulators](SUPPORTED_SYSTEMS.md)). Android games appear automatically via `CATEGORY_GAME` detection plus a manual app picker for sideloaded ports.
+Folder scanning covers 28 console and PC platforms, from 8-bit and 16-bit systems (Game Boy, GBC, GBA, NES, SNES, Mega Drive, Master System, Game Gear, PC Engine, Atari 2600, Arcade) through PS1, N64, Saturn, Dreamcast, NDS, PSP, PS2 (`NetherSX2`, `ArmSX2`, `Play!`), GameCube, Wii, Wii U, 3DS, PS Vita, Original Xbox (`hakuX`), Xbox 360 (`Xendroid / Xendroid+`, `aX360e`, `Xenia`), PlayStation 3 (`aPS3e`, `RPCSX`), Nintendo Switch (`Eden`, `Citron`, `Sudachi`, `Yuzu`), and PC / Windows (`GameHub`, `Winlator`, `GameNative`, `MiceWine`, `Horizon Emu`). Native Android games and sideloaded ports complete the 29 platforms (see [Supported Systems & Emulators](SUPPORTED_SYSTEMS.md)).
 
-- Square `1:1` cover priority: automatic scraping queries SteamGridDB, ScreenScraper.fr, Libretro Thumbnails, Steam CDN, and Wikipedia, selecting `1024×1024` / `512×512` covers first and falling back to non-square posters only when no square cover exists.
-- Uncropped manual framing: manual artwork search lets you filter by `Size: All`, `Force: 1:1 Square` / `Force: 16:9 Wide`, or `Force: 600×600+` / `Force: 16:9 HD`, import local images from your device, and pan/zoom the full image before saving `600×600` (`1:1`) covers or `1920×1080` (`16:9`) hero backgrounds.
-- RetroAchievements trophies: sign in with your RetroAchievements username and Web API Key under `Manage > Accounts & Sources` to show your avatar and unlocked trophy count on Home and in the Quick Guide.
-- Telemetry, first-boot setup & languages: bottom tiles show real-time FPS with a sparkline, display refresh rate (`Hz`), RAM usage, battery temperature, free space, clock, and connected controller status. First launch greets new users with a 6-step guided setup (language, player profile with built-in avatars or gallery photos, emulator selection including platforms to install later, automatic `ROMs/` subfolder creation or manual mapping later, accent color, and optional RetroAchievements/scraper login). You also get an animated boot splash with an optional startup chime, an Android home launcher toggle, per-system enable switches, recoverable hidden games (`Manage > Hidden Games`), and language selection under `Manage > Profile, Theme & Launcher` (`Auto (System)`, defaulting to English outside Portuguese and Spanish locales, `English`, `Português (BR)`, or `Español`).
+- Console-style Game Hub: selecting a game from Library opens a dedicated screen with blurred hero art, auto-fetched synopsis and age rating badge (DEJUS / ESRB / PEGI), physical CD/disc case box cover, tracked play time, RetroAchievements progress + recent badges, local captures card, and a 2-column Game Details modal.
+- Return directly to IntoTheBox on game exit: enabled under `Manage > Profile, Theme & Launcher`, compatible emulators launch straight into gameplay (`--pause-menu-exit` for PPSSPP, direct `EmulationActivity` launches for Switch, 3DS, Dolphin, NetherSX2, melonDS, and DraStic) and return cleanly to IntoTheBox in fullscreen when you exit.
+- Square `1:1` cover priority & uncropped cropper: automatic scraping queries SteamGridDB, ScreenScraper.fr, Libretro Thumbnails, Steam CDN, and Wikipedia (`1024×1024` / `512×512` first), while manual framing lets you filter by aspect ratio, import local images, and pan/zoom freely before saving `600×600` covers or `1920×1080` backdrops.
+- Telemetry, 6-step setup & `4:3` adaptive layout: bottom tiles measure real-time FPS with sparkline, display `Hz`, RAM, battery temperature, free storage, clock, and connected controller. First launch guides language (`Auto`, `English`, `Português (BR)`, `Español`), gamer profile, emulator selection, automatic `ROMs/` subfolder scaffolding or manual mapping, accent color, and optional RetroAchievements/scraper accounts.
 
 ---
 

@@ -1,14 +1,14 @@
 <div align="center">
   <img src="assets/intothebox-logo.png" width="96" alt="Logo do IntoTheBox" />
   <h1>IntoTheBox</h1>
-  <p>Frontend Android para emuladores e jogos nativos, feito para controle e tela de toque.</p>
+  <p>Frontend Android para emuladores, jogos de PC e títulos nativos, feito para controle e tela de toque.</p>
   <p><a href="README.md">English</a> · <strong>Português (BR)</strong> · <a href="https://mineminutos.github.io/IntoTheBox/pt-br/">Site oficial</a></p>
   <p>
     <a href="https://github.com/Mineminutos/IntoTheBox/releases/latest">
-      <img src="https://img.shields.io/badge/Download-%C3%9Altimo%20APK-26EC46?style=for-the-badge&logo=android&logoColor=white" alt="Baixar último APK" />
+      <img src="https://img.shields.io/badge/Download-APK%20v1.3.0-26EC46?style=for-the-badge&logo=android&logoColor=white" alt="Baixar APK v1.3.0" />
     </a>
   </p>
-  <p><sub>Android 8.0+ · Paisagem · Inglês, Português (BR) e Espanhol · Gratuito, sem anúncios</sub></p>
+  <p><sub>Android 8.0+ · Paisagem · Inglês, Português (BR) e Espanhol · 29 plataformas · Gratuito, sem anúncios</sub></p>
 </div>
 
 ---
@@ -28,11 +28,17 @@
   </tr>
   <tr>
     <td align="center" width="50%">
+      <img src="assets/preview-game-hub.png" alt="Tela de Hub do Jogo no IntoTheBox" /><br />
+      <sub><strong>Hub do Jogo</strong> — Capa em caixinha de CD, tempo jogado e conquistas do RetroAchievements, sinopse, classificação indicativa e barra de ações</sub>
+    </td>
+    <td align="center" width="50%">
       <img src="assets/preview-guide.png" alt="Guia flutuante do IntoTheBox" /><br />
       <sub><strong>Guia rápido</strong> — Últimos jogos abertos, emuladores instalados, leitura de hardware e cor de destaque</sub>
     </td>
-    <td align="center" width="50%">
-      <img src="assets/preview-artwork-crop.png" alt="Recorte interativo de capa do IntoTheBox" /><br />
+  </tr>
+  <tr>
+    <td align="center" colspan="2">
+      <img src="assets/preview-artwork-crop.png" alt="Recorte interativo de capa do IntoTheBox" width="60%" /><br />
       <sub><strong>Troca e recorte de arte</strong> — Busca online com filtro de tamanho e ajuste livre de zoom e enquadramento</sub>
     </td>
   </tr>
@@ -42,14 +48,14 @@
 
 ## Recursos
 
-O IntoTheBox reúne jogos de emulador e jogos nativos do Android numa interface horizontal pensada para portáteis, celulares com controle acoplado e tablets. No controle, você navega pelo D-Pad ou analógico esquerdo, abre o jogo com `A`, chama as opções em `Menu / Start`, troca o emulador daquele jogo no `View / Select`, favorita no `X`, pesquisa no `Y`, alterna abas com `LB / RB` e abre o painel lateral pelo botão `Guia`. Na tela de toque, o primeiro toque só seleciona o card e atualiza o fundo `16:9`; o segundo toque abre o jogo e segurar abre o menu de opções — assim ninguém inicia nada por esbarrão ao rolar a biblioteca.
+O IntoTheBox reúne jogos de emulador, atalhos de PC e aplicativos nativos do Android numa interface horizontal pensada para portáteis, celulares com controle acoplado e tablets. No controle, você navega pelo D-Pad ou analógico esquerdo, abre o jogo ou a tela de detalhes com `A`, chama as opções em `Menu / Start`, escolhe o emulador no `View / Select`, favorita no `X`, pesquisa no `Y`, alterna abas com `LB / RB` e abre o painel lateral pelo botão `Guia`. Na tela de toque, selecionar um título pela Biblioteca abre o **Hub do Jogo** com informações completas, sem iniciar emuladores por esbarrão ao rolar a lista.
 
-A varredura lê pastas dedicadas de 24 plataformas, dos sistemas 8-bit e 16-bit (Game Boy, GBC, GBA, NES, SNES, Mega Drive, Master System, Game Gear, PC Engine, Atari 2600 e Arcade) até PS1, N64, Saturn, Dreamcast, NDS, PSP, PS2, GameCube, Wii, Wii U, 3DS, PS Vita e Nintendo Switch. O app já traz perfis de abertura para os emuladores standalone mais usados e núcleos do RetroArch, além de aceitar qualquer APK cadastrado manualmente (lista completa em [Sistemas suportados](SUPPORTED_SYSTEMS.md)). Jogos Android entram pela detecção automática do sistema ou por escolha manual na lista de pacotes instalados, útil para ports e apps fora da Play Store.
+A varredura reconhece 28 plataformas de console e PC, dos clássicos 8-bit e 16-bit (Game Boy, GBC, GBA, NES, SNES, Mega Drive, Master System, Game Gear, PC Engine, Atari 2600 e Arcade) até PS1, N64, Saturn, Dreamcast, NDS, PSP, PS2 (`NetherSX2`, `ArmSX2`, `Play!`), GameCube, Wii, Wii U, 3DS, PS Vita, Xbox Original (`hakuX`), Xbox 360 (`Xendroid / Xendroid+`, `aX360e`, `Xenia`), PlayStation 3 (`aPS3e`, `RPCSX`), Nintendo Switch (`Eden`, `Citron`, `Sudachi`, `Yuzu`) e PC / Windows (`GameHub`, `Winlator`, `GameNative`, `MiceWine`, `Horizon Emu`), além de jogos Android nativos somando 29 plataformas (lista completa em [Sistemas suportados](SUPPORTED_SYSTEMS.md)).
 
-- Prioridade para capas `1:1`: ao escanear a biblioteca na SteamGridDB, ScreenScraper.fr, Libretro Thumbnails, Steam CDN e Wikipedia, a busca tenta primeiro artes quadradas (`1024×1024` ou `512×512`) e só recorre a pôsteres em outros formatos quando não existe capa `1:1`.
-- Enquadramento manual sem pré-corte: na busca manual de capa ou fundo, você filtra entre `Todos`, `1:1 / 16:9` e `600×600+` (`16:9 HD`), importa imagens do próprio aparelho e move ou aplica zoom sobre a imagem inteira antes de salvar em `600×600` (`1:1`) ou `1920×1080` (`16:9`).
-- RetroAchievements integrado: preenchendo usuário e Web API Key nas configurações, o topo da tela inicial e o guia lateral passam a exibir seu avatar e a contagem de troféus desbloqueados.
-- Painéis, abertura, assistente inicial e idiomas: os blocos da tela inicial medem FPS com linha de histórico, taxa de atualização (`Hz`), uso de RAM, temperatura da bateria, espaço livre e controle conectado. Na primeira abertura, um assistente em 6 etapas guia idioma, nome e avatar de perfil (padrão, avatares prontos ou foto do aparelho), escolha dos emuladores que você quer na biblioteca mesmo antes de instalar o app, criação automática das pastas em `ROMs/` ou seleção manual depois, cor de destaque e conexão opcional com RetroAchievements e buscadores de capa. O aplicativo também traz tela de abertura animada com som inicial opcional, modo launcher padrão do Android, chave para ativar ou desativar cada console em `Gerenciar > Emuladores`, lista de jogos ocultos restauráveis (`Gerenciar > Jogos ocultos`) e troca de idioma em `Gerenciar > Perfil, Tema & Launcher` (`Automático (Sistema)`, que adota inglês fora de sistemas em português ou espanhol, `English`, `Português (BR)` e `Español`).
+- Tela de Hub do Jogo: clicar em um jogo pela Biblioteca abre a ficha completa com fundo desfocado, sinopse e selo de classificação indicativa (ClassInd / ESRB / PEGI), capa em estilo caixa física, estatísticas de tempo jogado e conquistas do RetroAchievements com as 5 insígnias recentes, capturas locais e janela de detalhes em duas colunas.
+- Volta direta ao IntoTheBox ao fechar o jogo: ativada em `Gerenciar > Perfil, Tema & Launcher`, inicia os emuladores compatíveis direto na emulação (`--pause-menu-exit` no PPSSPP e `EmulationActivity` direta no Switch, 3DS, Dolphin, NetherSX2, melonDS e DraStic) e devolve você direto ao frontend em tela cheia ao sair.
+- Prioridade para capas `1:1` e recorte livre: a busca automática consulta SteamGridDB, ScreenScraper.fr, Libretro Thumbnails, Steam CDN e Wikipedia (`1024×1024` ou `512×512` primeiro). No editor manual, você filtra por proporção, importa fotos do aparelho e ajusta zoom e posição antes de salvar em `600×600` (`1:1`) ou `1920×1080` (`16:9`).
+- Painéis, assistente inicial e suporte `4:3`: blocos da tela inicial medem FPS com linha de histórico, `Hz` da tela, RAM, temperatura da bateria, espaço livre e controle conectado. Na primeira abertura, um fluxo em 6 etapas guia idioma (`Automático`, `Português (BR)`, `English`, `Español`), perfil, escolha de plataformas, criação automática ou manual das subpastas em `ROMs/`, cor de destaque e conexão opcional com RetroAchievements e buscadores de arte.
 
 ---
 

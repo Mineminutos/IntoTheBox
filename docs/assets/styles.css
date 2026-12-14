@@ -458,6 +458,11 @@ input {
   z-index: 2;
 }
 
+.console-screen img.fit-contain {
+  object-fit: contain;
+  background-color: #090b0e;
+}
+
 .hero-bezel-meta {
   display: flex;
   flex-wrap: wrap;
