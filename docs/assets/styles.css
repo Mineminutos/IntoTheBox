@@ -434,7 +434,7 @@ input {
 
 .console-screen {
   position: relative;
-  aspect-ratio: 2712 / 1220;
+  aspect-ratio: 16 / 9;
   width: 100%;
   overflow: hidden;
   border-radius: clamp(11px, 1.6vw, 17px);

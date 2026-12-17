@@ -28,7 +28,7 @@
   </tr>
   <tr>
     <td align="center" width="50%">
-      <img src="assets/preview-game-hub.png" alt="IntoTheBox Game Hub Screen" /><br />
+      <img src="assets/preview-game-hub-en.png" alt="IntoTheBox Game Hub Screen" /><br />
       <sub><strong>Game Hub</strong> — Retail CD box cover, playtime & RetroAchievements progress, synopsis, age rating badge, and quick action dock</sub>
     </td>
     <td align="center" width="50%">
